@@ -1,0 +1,74 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import Link from "next/link";
+
+import { ContactSection } from "@/components/ContactSection";
+import { Reveal } from "@/components/Reveal";
+import { site } from "@/content/site";
+import { works } from "@/content/works";
+
+export const metadata: Metadata = {
+  title: "İşlər",
+  description:
+    "Usta Balabəy Balabəyovun seçilmiş əsərləri — sədəf və qiymətli daşlarla bəzədilmiş tar, saz və kamança.",
+  alternates: { canonical: "/works" },
+  openGraph: {
+    url: `${site.url}/works`,
+    title: `İşlər | ${site.name}`,
+    description: "Usta Balabəy Balabəyovun seçilmiş əsərləri.",
+    images: ["/images/og-image.png"],
+  },
+};
+
+export default function WorksPage() {
+  return (
+    <div className="mx-auto w-full max-w-[1300px] px-5 md:px-[30px] xl:px-10">
+      <div className="flex flex-col gap-[100px] pt-[60px] pb-[150px] xl:gap-[150px] xl:pt-[100px]">
+        <section className="flex flex-col gap-[50px]">
+          <Reveal>
+            <div className="flex flex-col gap-4">
+              <h1 className="type-h2 text-ink">Seçilmiş əsərlər</h1>
+              <p className="type-body">Usta Balabəyin seçilmiş əsərləri</p>
+            </div>
+          </Reveal>
+
+          <div className="grid grid-cols-1 gap-[50px] md:grid-cols-2">
+            {works.map((work, index) => (
+              <Reveal key={work.slug} delay={index * 0.1}>
+                <article className="flex flex-col gap-5">
+                  <Link
+                    href={`/works/${work.slug}`}
+                    className="group block overflow-hidden"
+                  >
+                    <Image
+                      src={work.cover.src}
+                      alt={work.cover.alt}
+                      width={work.cover.width}
+                      height={work.cover.height}
+                      sizes="(max-width: 768px) 100vw, 50vw"
+                      className="h-auto w-full object-cover grayscale transition-all duration-500 group-hover:scale-[1.02] group-hover:grayscale-0"
+                    />
+                  </Link>
+
+                  <div className="flex flex-col gap-3">
+                    <h2 className="type-h3 text-ink">
+                      <Link
+                        href={`/works/${work.slug}`}
+                        className="transition-colors hover:text-white"
+                      >
+                        {work.title}
+                      </Link>
+                    </h2>
+                    <p className="type-body">{work.summary}</p>
+                  </div>
+                </article>
+              </Reveal>
+            ))}
+          </div>
+        </section>
+
+        <ContactSection heading="Contact" />
+      </div>
+    </div>
+  );
+}
