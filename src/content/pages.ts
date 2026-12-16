@@ -98,7 +98,7 @@ export const biography: PageBlock[] = [
   },
   {
     type: "paragraph",
-    text: "Balabəyov öz alətlərini Azərbaycan muzeylərində görmək və gələcək nəsilləri ruhlandırmaq arzusunda idi. O, öz bədii baxışlarını həyata keçirmək üçün tez-tez maddi və maddi sıxıntıları dəf edərək, yorulmadan çalışırdı. Onun fədakarlığı Azərbaycan musiqisinin və sənətkarlığının zəngin ənənələrinin yaşamasını təmin edir.",
+    text: "Balabəyov öz alətlərini Azərbaycan muzeylərində görmək və gələcək nəsilləri ruhlandırmaq arzusunda idi. O, öz bədii baxışlarını həyata keçirmək üçün tez-tez maddi sıxıntıları dəf edərək, yorulmadan çalışırdı. Onun fədakarlığı Azərbaycan musiqisinin və sənətkarlığının zəngin ənənələrinin yaşamasını təmin edir.",
   },
 ];
 
