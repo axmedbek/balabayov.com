@@ -24,8 +24,8 @@ export interface Publication {
   title: string;
   /** Date label shown on the index card, e.g. "İyun, 2019-cu il." */
   dateLabel: string;
-  /** Outlet the piece appeared in, e.g. "Ünvanımız Azərbaycandır". */
-  outlet: string;
+  /** Outlet the piece appeared in, e.g. "Ünvanımız Azərbaycandır". Omit for pieces written for this site. */
+  outlet?: string;
   /** Author credit, when the original article named one. */
   byline?: string;
   cover: PublicationImage;
@@ -33,6 +33,61 @@ export interface Publication {
 }
 
 export const publications: Publication[] = [
+  {
+    slug: "efsanevi-tarimin-sedefi-dusdu",
+    title: "Əfsanəvi tarımın sədəfi düşdü",
+    dateLabel: "Dekabr, 2026-cı il.",
+    byline: "İlqar İmamverdiyev",
+    cover: {
+      src: "/images/pub-1-louvre.jpg",
+      alt: "Balabəy Balabəyovun Heydər Əliyevə ərmağan etdiyi sədəfli tar",
+      width: 1500,
+      height: 1165,
+    },
+    blocks: [
+      {
+        type: "paragraph",
+        text: "İlqar İmamverdiyev — professor, sənətşünaslıq elmləri doktoru, Türk Xalq Musiqisinə Xidmət mükafatçısı",
+      },
+      {
+        type: "paragraph",
+        text: "Uzun müddətdi ki, zəng etməyə gücüm yetmirdi. Bu gün telefonumda Balabəyin telefonuma qeyd etdiyim zəngi gələndə tərəddüd etdim, qorxurdum ki, bəd xəbər verilməsin. Qorxduğum gerçək imiş sən demə. Balabəyin səsini dinləmək arzusunda olsam da, bu dəfə nəsib olmadı. Bir xanımın kədərə bələnmiş nisgilli səsi məni çaşdırdı. Səsinin titrəməsini dinləyərkən, heç xoş xəbərin olmadığını həmin an anladım. Üç gün öncə hadisənin olmasını xəbər verəndə dinləmək çox çətindir ən əziz adamımı itirmək. Fəxr etdiyim, qürurlanıb öyündüyüm dahi şəxsiyyət, insanlığın, həssalığın, zərifliyin, abır-həyalığın, əxlaqın timsalı, tayı-bərabəri olmayan Balabəy adlı əziz sənətkar övladımızın nadidə örnəyini.",
+      },
+      {
+        type: "paragraph",
+        text: "Bəli, Azərbaycan tarixində əfsanəvi əl işlərin əfsanəvi sənətkarı olan Balabəy Balabəyov adlı Dan ulduzu ömrünün 60-ıncı ilinə kimi parladı və pünhanca söndü də getdi. Müəmmalı məkana axan ulduzlardan biri də Balabəy Balabəyov oldu nə yazıq ki... Əfsanəvi əl işləri ilə yeri-göyü lərzəyə salırdı. Mənim kəşf etdiyim fantastik təfəkkür sahibi nə yerə sığırdı, nə göyə. Onun mübarək əllərində zühur edən əl işləri bir möcüzə, əsl sənət əsərləri içərisində nur idi, inci idi, dürr-gövhər idi, mücövhər idi. Qədrini sağlığında layiqincə bilmədik səd heyif. Fanatik çalışmalarıyla, səbirlə, rəvanla rekord üstünə rekord qazandırırdı mənim tanıdığım 40 il ərzində.",
+      },
+      {
+        type: "image",
+        image: {
+          src: "/images/pub-1-louvre.jpg",
+          alt: "Tar ustası Balabəy Balabəyovun Heydər Əliyevə ərmağan etdiyi sədəfli tar",
+          width: 1500,
+          height: 1165,
+        },
+      },
+      {
+        type: "paragraph",
+        text: "Tar ustası Balabəy Balabəyovun Azərbaycan Respublikasının Prezidenti, Ulu öndərimiz Heydər Əliyevə ərmağan etdiyi sədəfli tar.",
+      },
+      {
+        type: "paragraph",
+        text: "Balabəy mənim özüm üçün kəşf etdiyim, qeyri-adi insanlar içərisində əlçatmaz sənətkarlıq zirvəni fəth etmiş sənət dünyasının fatehi idi. Bu müddət ərzində Balabəyin yaradıcılıq işlərini ən yaxından izləyən sənətşünas kimi. Məqalə yazmadan öncə telefonla çox suallar verirdim Türkiyədən. Aylarla bilgilərini öyrənməyə çalışırdım, məramını, məqsədini, arzusunu, amalını bilmək istəyirdim. Sədəf işləməçiliyi ilə bağlı türk, ərəb, fars, özbək sənətkarlarının əl işlərini votsapla göndərirdim ki, heyrətləndirəm. Lakin buna nail ola bilmirdim. Göndərdiyim foto görüntülərin elmi dəyərini sənətşünas alim kimi dəyərləndirib öz mütəxəssis münasibətini bildirir, heyrətamiz elmi cavablarla məni mat edirdi. Telefonla olan bu dialoqumuz zamanı Balabəyin öz peşəsinin incəliklərinə, dərin qatlarınadək bələd olmasına heyran qalırdım. Və Balabəyin fikirləri əsasında onun sənətkarlıq məziyyətlərini üzə çıxarda bilən bir neçə məqalə yazıb Türkiyədə, Qars-Qafqaz universitetində, çalışan Professor İlkin Qulusoyun imkanlarıyla, daha sonra Azərbaycan Folklor İnstitutunun “Dədə Qorqud” jurnalında professor Ramazan Qafarlının xeyir-duası ilə 26 səhifənin hamısı (istisna olaraq) yayımlandı.",
+      },
+      {
+        type: "paragraph",
+        text: "2025-ci ildə Azərbaycan Mədəniyyət Mərkəzinin, Ankara şəhər Mədəniyyət və Turizm İdarəsi ilə Türkiyə Mədəniyyət və Turizm Nazirliyinin işbirliyində Türkiyədə “Nizami Gəncəvi əsərləri miniatürlərdə” adlı rəsm müsabiqəsinin dövlət səviyyəsində keçiriləcəyi qərarlaşdırılmışdı. Balabəyin Nizami Gəncəvinin əsərləri əsasında düzəltdiyi qeyri-adi sədəfli tarı ilə iştirak edə bilməsi üçün 31 mart 2025-ci ildə “525-ci qəzet”də “Balabəyin əl işləri qalib olmağı vəd edir” adlı məqaləm yayımlandı. Nə yazıq ki, Balabəy bu müsabiqəyə dəvət edilmədi. Məqsədim Balabəyin sənətkarlıq işlərini nəinki Azərbaycanda, hətta Türk dünyasında tanıtmaq idi. Bu məramla da oğlum Əli İmamverdinin türk dilinə çevirdiyi, həmmüəllif olduğumuz “Türk dünyasının ortaq dəyər - tar” adlı kitabımızı 2024-cü ildə yazmağa başlayanda Balabəyin 58 yaşı var idi. Özünün razılığı əsasında həmin kitabımı Balabəy Balabəyovun 60 illiyinə, qaziantepli qabırğalı tar-saz, bağlama ustası Mustafa Akkayanın isə 50-cı il yubileyi münasibəti ilə hər iki qardaş ölkənin sənətkarlarına ithaf etməyimlə qürurlandım. 60 illik yubileyinə iki il qalmış öncədən məramımı bildirib dedim: “Balabəy, mənim vaxtım yoxdur. Qoy 60 illik yubileyini mən iki il öncədən (İksad yayım evi tərəfindən 2025-ci ildə nəşr olunan 525 səhifəlik elmi kitab) təbrik edim, mənəvi borcumu yerinə yetirim”.",
+      },
+      {
+        type: "paragraph",
+        text: "60 illik yubileyinə məxsusi kitab bağlamağım, Balabəyin ömür kitabının da 60-cı ilində bağlanmasının xəbərçisi idimi görəsən? Bu da bir Allahın hikməti deyilmi? Bu ağır itkidən kədərləndiyimi bildirərək deyirəm: “Balabəy, sənin ömrün yaratdığın əsərlərinlə uzunömürlüdür, zamana-məkana, dövrə sığmazdı. İcad etdiyin əfsanəvi yaradıcılıq mirasınla ana vətənimizə etdiyin müqəddəs xidmətinlə nəinki xalqımızın, hətta Türk dünyasının milli-mənəviyyat tarixində öz ömrünü ən yüksək dəyərlər səviyyəsində hələ qərinələr boyu yaşadacaqdır”.",
+      },
+      {
+        type: "paragraph",
+        text: "Məkanın cənnət olsun, Balabəy!",
+      },
+    ],
+  },
   {
     slug: "publications-1",
     title: "Sənəti ilə ucalan insan",

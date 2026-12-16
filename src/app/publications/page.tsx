@@ -63,7 +63,11 @@ export default function PublicationsPage() {
                       </Link>
                     </h2>
                     <p className="type-body">{publication.dateLabel}</p>
-                    <p className="type-body">&ldquo;{publication.outlet}&rdquo;</p>
+                    {publication.outlet ? (
+                      <p className="type-body">&ldquo;{publication.outlet}&rdquo;</p>
+                    ) : publication.byline ? (
+                      <p className="type-body">{publication.byline}</p>
+                    ) : null}
 
                     <Link
                       href={`/publications/${publication.slug}`}

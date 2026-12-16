@@ -67,7 +67,9 @@ export default async function PublicationDetailPage({
     ...(publication.byline
       ? { author: { "@type": "Person", name: publication.byline } }
       : {}),
-    publisher: { "@type": "Organization", name: publication.outlet },
+    ...(publication.outlet
+      ? { publisher: { "@type": "Organization", name: publication.outlet } }
+      : {}),
     about: { "@type": "Person", name: site.name, url: site.url },
   };
 
@@ -84,7 +86,8 @@ export default async function PublicationDetailPage({
             <header className="flex max-w-[900px] flex-col gap-3">
               <h1 className="type-h2 text-ink">{publication.title}</h1>
               <p className="type-body">
-                {publication.dateLabel} | &ldquo;{publication.outlet}&rdquo;
+                {publication.dateLabel}
+                {publication.outlet ? <> | &ldquo;{publication.outlet}&rdquo;</> : null}
                 {publication.byline ? ` | ${publication.byline}` : ""}
               </p>
             </header>
