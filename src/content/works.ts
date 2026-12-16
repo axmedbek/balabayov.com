@@ -4,7 +4,7 @@ export interface WorkImage {
   alt: string;
   width: number;
   height: number;
-  /** Covers only: turn a portrait photo 90° clockwise so the works-list card is landscape. */
+  /** Covers only: turn a portrait photo 90° counter-clockwise so the works-list card is landscape. */
   rotate?: 90;
 }
 
