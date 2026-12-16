@@ -50,7 +50,7 @@ export const aboutIntro: PageBlock[] = [
   },
   {
     type: "paragraph",
-    text: "Ömrünün son ilini xərçənglə mübarizədə keçirən Balabəy Balabəyov 13 dekabr 2026-cı ildə gözlərini əbədi yumdu. Sədəfə can verən əllər susdu, amma onun yaratdığı alətlərdə işıq sönmədi. Hər tarın, hər kamançanın, hər sazın üzərində ustadın nəfəsi, səbri və sevgisi yaşamaqdadır.",
+    text: "Balabəy Balabəyov 13 dekabr 2026-cı ildə gözlərini əbədi yumdu.",
   },
 ];
 
@@ -99,6 +99,10 @@ export const biography: PageBlock[] = [
   {
     type: "paragraph",
     text: "Balabəyov öz alətlərini Azərbaycan muzeylərində görmək və gələcək nəsilləri ruhlandırmaq arzusunda idi. O, öz bədii baxışlarını həyata keçirmək üçün tez-tez maddi sıxıntıları dəf edərək, yorulmadan çalışırdı. Onun fədakarlığı Azərbaycan musiqisinin və sənətkarlığının zəngin ənənələrinin yaşamasını təmin edir.",
+  },
+  {
+    type: "paragraph",
+    text: "Ömrünün son ilini xərçənglə mübarizədə keçirən Balabəy Balabəyov 13 dekabr 2026-cı ildə gözlərini əbədi yumdu. Sədəfə can verən əllər susdu, amma onun yaratdığı alətlərdə işıq sönmədi. Hər tarın, hər kamançanın, hər sazın üzərində ustadın nəfəsi, səbri və sevgisi yaşamaqdadır.",
   },
 ];
 

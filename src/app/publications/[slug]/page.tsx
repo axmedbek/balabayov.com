@@ -118,10 +118,10 @@ export default async function PublicationDetailPage({
                         alt={block.image.alt}
                         width={block.image.width}
                         height={block.image.height}
-                        sizes={block.image.centered ? `${block.image.width}px` : "100vw"}
+                        sizes={block.image.centered ? "420px" : "100vw"}
                         className={
                           block.image.centered
-                            ? "mx-auto h-auto w-auto max-w-full"
+                            ? "mx-auto h-auto w-full max-w-[420px]"
                             : "h-auto w-full object-cover"
                         }
                       />
