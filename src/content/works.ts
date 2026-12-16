@@ -153,7 +153,6 @@ export const works: Work[] = [
       {
         type: "gallery",
         images: [
-          { src: "/images/work-nard-11.webp", alt: "Məcnun və ceyran, ümumi görünüş", width: 1200, height: 1800 },
           { src: "/images/work-nard-12.webp", alt: "Məcnun və ceyran səhnəsi", width: 1200, height: 1800 },
           { src: "/images/work-nard-13.webp", alt: "Məcnun və ceyran, yandan görünüş", width: 1200, height: 1800 },
           { src: "/images/work-nard-14.webp", alt: "Məcnun səhnəsi və həndəsi sədəf mozaikası", width: 1200, height: 1800 },
