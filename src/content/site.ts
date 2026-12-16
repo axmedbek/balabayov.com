@@ -2,6 +2,7 @@
  * Site-level configuration: identity, contact details and navigation.
  * These values mirror the `siteSettings` singleton in Sanity, so swapping the
  * static import for a CMS query later is a one-line change per consumer.
+ * Deploys: pushing to main triggers a Vercel production deploy.
  */
 
 export const site = {
