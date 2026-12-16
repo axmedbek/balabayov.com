@@ -117,7 +117,7 @@ export const works: Work[] = [
     year: 2015,
     summary:
       'Nizami Gəncəvinin "Xosrov və Şirin" və "Leyli və Məcnun" poemalarından səhnələrlə bəzədilmiş, yarımçıq qalmış sədəfli nərd.',
-    materials: "Sədəf, qızıl, brilyant daşlar.",
+    materials: "Sədəf, qızıl, brilyant daşlar, daşlaşmış ağac (təbii daş).",
     cover: {
       src: "/images/work-nard-01.webp",
       alt: "Sədəfli nərd: ay işığında Bisütun dağını çapan Fərhad və atlı Şirin",
@@ -128,8 +128,8 @@ export const works: Work[] = [
       {
         type: "text",
         body: [
-          'Balabəy Balabəyov bu nərd üzərində 2014–2015-ci illərdə işləməyə başlasa da, onu sona çatdırmağa macal tapmadı. Taxtanın bir tərəfində Nizami Gəncəvinin "Xosrov və Şirin" poemasından səhnə təsvir olunub: ay işığında Bisütun dağını çapan Fərhad və atlı Şirin. Digər tərəfdə "Leyli və Məcnun"dan səhrada ceyranı oxşayan Məcnun canlanır. Səhnələr sədəf və qızılla işlənib, gecə səmasındakı ulduzlar brilyant daşlarla bəzədilib, ətrafı isə həndəsi sədəf mozaikası ilə haşiyələnib. Yarımçıq qalsa da, bu əsər ustanın əl işinin incəliyini olduğu kimi göstərir.',
-          "Materiallar: Sədəf, qızıl, brilyant daşlar.",
+          'Balabəy Balabəyov bu nərd üzərində 2014–2015-ci illərdə işləməyə başlasa da, onu sona çatdırmaq ona qismət olmadı. Taxtanın bir tərəfində Nizami Gəncəvinin "Xosrov və Şirin" poemasından səhnə təsvir olunub: ay işığında Bisütun dağını çapan Fərhad və atlı Şirin. Fərhadın çapdığı dağ təbii daşdan, daşlaşmış (fossilləşmiş) ağacdan işlənib. Digər tərəfdə "Leyli və Məcnun"dan səhrada ceyranı oxşayan Məcnun canlanır. Səhnələr sədəf və qızılla işlənib, gecə səmasındakı ulduzlar brilyant daşlarla bəzədilib, ətrafı isə həndəsi sədəf mozaikası ilə haşiyələnib. Yarımçıq qalsa da, bu əsər ustanın əl işinin incəliyini olduğu kimi göstərir.',
+          "Materiallar: Sədəf, qızıl, brilyant daşlar, daşlaşmış ağac (təbii daş).",
         ],
       },
       {
