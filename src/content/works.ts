@@ -136,7 +136,6 @@ export const works: Work[] = [
         type: "gallery",
         images: [
           { src: "/images/work-nard-01.webp", alt: "Fərhad və Şirin səhnəsi, ümumi görünüş", width: 1200, height: 1800 },
-          { src: "/images/work-nard-02.webp", alt: "Bisütun dağını çapan Fərhad və atlı Şirin", width: 1200, height: 1800 },
           { src: "/images/work-nard-03.webp", alt: "Fərhadın sədəfdən işlənmiş təsviri, yaxın plan", width: 1200, height: 1800 },
           { src: "/images/work-nard-04.webp", alt: "Atlı Şirinin sədəfdən işlənmiş təsviri, yaxın plan", width: 1200, height: 1800 },
           { src: "/images/work-nard-05.webp", alt: "Ay, brilyant ulduzlar və Fərhad", width: 1200, height: 1800 },
