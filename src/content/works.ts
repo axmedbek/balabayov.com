@@ -111,6 +111,74 @@ export const works: Work[] = [
       },
     ],
   },
+  {
+    slug: "nard",
+    title: "Nərd (2014–2015)",
+    year: 2015,
+    summary:
+      'Nizami Gəncəvinin "Xosrov və Şirin" və "Leyli və Məcnun" poemalarından səhnələrlə bəzədilmiş, yarımçıq qalmış sədəfli nərd.',
+    materials: "Sədəf, qızıl, brilyant daşlar.",
+    cover: {
+      src: "/images/work-nard-01.webp",
+      alt: "Sədəfli nərd: ay işığında Bisütun dağını çapan Fərhad və atlı Şirin",
+      width: 1200,
+      height: 1800,
+    },
+    blocks: [
+      {
+        type: "text",
+        body: [
+          'Balabəy Balabəyov bu nərd üzərində 2014–2015-ci illərdə işləməyə başlasa da, onu sona çatdırmağa macal tapmadı. Taxtanın bir tərəfində Nizami Gəncəvinin "Xosrov və Şirin" poemasından səhnə təsvir olunub: ay işığında Bisütun dağını çapan Fərhad və atlı Şirin. Digər tərəfdə "Leyli və Məcnun"dan səhrada ceyranı oxşayan Məcnun canlanır. Səhnələr sədəf və qızılla işlənib, gecə səmasındakı ulduzlar brilyant daşlarla bəzədilib, ətrafı isə həndəsi sədəf mozaikası ilə haşiyələnib. Yarımçıq qalsa da, bu əsər ustanın əl işinin incəliyini olduğu kimi göstərir.',
+          "Materiallar: Sədəf, qızıl, brilyant daşlar.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-nard-01.webp", alt: "Fərhad və Şirin səhnəsi, ümumi görünüş", width: 1200, height: 1800 },
+          { src: "/images/work-nard-02.webp", alt: "Bisütun dağını çapan Fərhad və atlı Şirin", width: 1200, height: 1800 },
+          { src: "/images/work-nard-03.webp", alt: "Fərhadın sədəfdən işlənmiş təsviri, yaxın plan", width: 1200, height: 1800 },
+          { src: "/images/work-nard-04.webp", alt: "Atlı Şirinin sədəfdən işlənmiş təsviri, yaxın plan", width: 1200, height: 1800 },
+          { src: "/images/work-nard-05.webp", alt: "Ay, brilyant ulduzlar və Fərhad", width: 1200, height: 1800 },
+          { src: "/images/work-nard-06.webp", alt: "Fərhad səhnəsi, yandan görünüş", width: 1200, height: 1800 },
+          { src: "/images/work-nard-07.webp", alt: "Şirin və at, yandan görünüş", width: 1200, height: 1800 },
+          { src: "/images/work-nard-08.webp", alt: "Fərhad və Şirin səhnəsi, yandan görünüş", width: 1200, height: 1800 },
+          { src: "/images/work-nard-09.webp", alt: "Səhnə və qızıl haşiyəli sədəf mozaikası", width: 1200, height: 1800 },
+          { src: "/images/work-nard-10.webp", alt: "Səhnənin aşağı hissəsi və sədəf mozaikası", width: 1200, height: 1600 },
+        ],
+      },
+      {
+        type: "text",
+        body: ['Taxtanın digər tərəfi: "Leyli və Məcnun"dan səhrada ceyranı oxşayan Məcnun.'],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-nard-11.webp", alt: "Məcnun və ceyran, ümumi görünüş", width: 1200, height: 1800 },
+          { src: "/images/work-nard-12.webp", alt: "Məcnun və ceyran səhnəsi", width: 1200, height: 1800 },
+          { src: "/images/work-nard-13.webp", alt: "Məcnun və ceyran, yandan görünüş", width: 1200, height: 1800 },
+          { src: "/images/work-nard-14.webp", alt: "Məcnun səhnəsi və həndəsi sədəf mozaikası", width: 1200, height: 1800 },
+          { src: "/images/work-nard-15.webp", alt: "Abalon sədəfdən ağac və brilyant ulduzlar, yaxın plan", width: 1200, height: 1600 },
+        ],
+      },
+      {
+        type: "text",
+        body: ["Detallar: oyun xanaları, nərd daşı və haşiyələr."],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-nard-16.webp", alt: "Oyun xanaları və brilyantla bəzədilmiş nərd daşı", width: 1200, height: 1600 },
+          { src: "/images/work-nard-17.webp", alt: "Sədəf oyun xanaları və naxışlı haşiyə", width: 1200, height: 1600 },
+          { src: "/images/work-nard-18.webp", alt: "Sədəf, qızıl və brilyantlarla bəzədilmiş nərd daşı", width: 1200, height: 1600 },
+          { src: "/images/work-nard-19.webp", alt: "Qızıl naxışlı künc haşiyəsi", width: 1200, height: 1600 },
+          { src: "/images/work-nard-20.webp", alt: "Sədəf mozaikası və naxışlı haşiyə", width: 1200, height: 1600 },
+          { src: "/images/work-nard-21.webp", alt: "Sədəf naxışlı kənar haşiyə", width: 1200, height: 1800 },
+          { src: "/images/work-nard-22.webp", alt: "Nərdin kənar haşiyəsi və tutacağı", width: 1200, height: 1800 },
+        ],
+      },
+    ],
+  },
 ];
 
 export const getWork = (slug: string) => works.find((w) => w.slug === slug);
