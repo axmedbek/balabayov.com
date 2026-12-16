@@ -49,7 +49,7 @@ export default function PublicationsPage() {
                       width={publication.cover.width}
                       height={publication.cover.height}
                       sizes="(max-width: 768px) 100vw, 50vw"
-                      className="h-auto w-full object-cover grayscale transition-all duration-500 group-hover:scale-[1.02] group-hover:grayscale-0"
+                      className="h-auto w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                     />
                   </Link>
 

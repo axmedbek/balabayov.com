@@ -79,7 +79,7 @@ export default function HomePage() {
                     width={tile.width}
                     height={tile.height}
                     sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 60vw"
-                    className="h-full w-full object-cover grayscale transition-all duration-500 group-hover:scale-[1.02] group-hover:grayscale-0"
+                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                   />
                 </Link>
               </Reveal>
@@ -105,7 +105,7 @@ export default function HomePage() {
                   alt="Usta Balabəy Balabəyov emalatxanasında"
                   fill
                   sizes="(max-width: 1280px) 100vw, 50vw"
-                  className="object-cover grayscale"
+                  className="object-cover"
                 />
               </div>
             </Reveal>
