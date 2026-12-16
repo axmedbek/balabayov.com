@@ -4,6 +4,8 @@ export interface WorkImage {
   alt: string;
   width: number;
   height: number;
+  /** Covers only: turn a portrait photo 90° clockwise so the works-list card is landscape. */
+  rotate?: 90;
 }
 
 /** A block of a work's detail page — either prose or a run of images. */
@@ -119,10 +121,11 @@ export const works: Work[] = [
       'Nizami Gəncəvinin "Xosrov və Şirin" və "Leyli və Məcnun" poemalarından səhnələrlə bəzədilmiş, yarımçıq qalmış sədəfli nərd.',
     materials: "Sədəf, qızıl, brilyant daşlar, daşlaşmış ağac (təbii daş).",
     cover: {
-      src: "/images/work-nard-01.webp",
-      alt: "Sədəfli nərd: ay işığında Bisütun dağını çapan Fərhad və atlı Şirin",
+      src: "/images/work-nard-16.webp",
+      alt: "Sədəfli nərdin oyun xanaları və brilyantla bəzədilmiş nərd daşı",
       width: 1200,
-      height: 1800,
+      height: 1600,
+      rotate: 90,
     },
     blocks: [
       {

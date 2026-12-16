@@ -38,7 +38,7 @@ export default function WorksPage() {
                 <article className="flex flex-col gap-5">
                   <Link
                     href={`/works/${work.slug}`}
-                    className="group block overflow-hidden"
+                    className="group relative block aspect-[3/2] overflow-hidden"
                   >
                     <Image
                       src={work.cover.src}
@@ -46,7 +46,12 @@ export default function WorksPage() {
                       width={work.cover.width}
                       height={work.cover.height}
                       sizes="(max-width: 768px) 100vw, 50vw"
-                      className="h-auto w-full object-cover grayscale transition-all duration-500 group-hover:scale-[1.02] group-hover:grayscale-0"
+                      className={
+                        work.cover.rotate
+                          ? // Portrait photo turned landscape: sized to the box's swapped sides, then rotated.
+                            "absolute top-1/2 left-1/2 h-[150%] w-[66.667%] max-w-none -translate-x-1/2 -translate-y-1/2 rotate-90 object-cover grayscale transition-all duration-500 group-hover:scale-[1.02] group-hover:grayscale-0"
+                          : "h-full w-full object-cover grayscale transition-all duration-500 group-hover:scale-[1.02] group-hover:grayscale-0"
+                      }
                     />
                   </Link>
 
