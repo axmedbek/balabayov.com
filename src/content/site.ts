@@ -15,7 +15,7 @@ export const site = {
     "Azerbaijani-Based Musical Instrument Artisan and Mother-of-Pearl Inlay Specialist.",
   heroFirstName: "Balabəy",
   heroLastName: "Balabəyov",
-  heroTaglineAz: ["Musiqi Alətləri Ustası", "Sədəf İşləri Sənətkarı"],
+  heroTaglineAz: ["MUSİQİ ALƏTLƏRİ USTASI", "SƏDƏF İŞLƏRİ SƏNƏTKARI"],
   heroTaglineEn: ["Musical Instrument Artisan", "Mother-of-Pearl Inlay Specialist"],
   email: "narminablb@gmail.com",
   phone: "+994504143888",
