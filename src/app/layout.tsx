@@ -91,6 +91,7 @@ const personJsonLd = {
   image: `${site.url}/images/about-portrait.jpg`,
   jobTitle: "Musiqi alətləri ustası və sədəf işləri sənətkarı",
   birthDate: site.birthDate,
+  deathDate: site.deathDate,
   birthPlace: {
     "@type": "Place",
     name: site.birthPlace,

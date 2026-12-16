@@ -22,6 +22,7 @@ export const site = {
   phone: "+994504143888",
   phoneDisplay: "+994 50 414 38 88",
   birthDate: "1966-04-23",
+  deathDate: "2026-12-13",
   birthPlace: "Balaxanı, Bakı, Azərbaycan",
   credit: {
     prefix: "Qızı",

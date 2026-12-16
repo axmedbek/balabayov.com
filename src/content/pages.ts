@@ -58,7 +58,7 @@ export const aboutIntro: PageBlock[] = [
 export const biography: PageBlock[] = [
   {
     type: "paragraph",
-    text: "Balabəy Balabəyov (d. 23 aprel 1966, Balaxanı, Bakı, Azərbaycan) — tanınmış Azərbaycan musiqi aləti sənətkarı və sədəflə kakma sənətinin qabaqcıllarından biridir. Ənənəvi Azərbaycan sənətkarlığını innovativ üsullarla birləşdirməsi ilə tanınan Balabayov musiqi alətlərində sədəfdən istifadə edərək təsvirlər yaradan və bu qədim sənət növünü inqilab edən ilk usta kimi fərqlənir.",
+    text: "Balabəy Balabəyov (23 aprel 1966, Balaxanı, Bakı, Azərbaycan – 13 dekabr 2026) — tanınmış Azərbaycan musiqi aləti sənətkarı və sədəflə kakma sənətinin qabaqcıllarından biri olub. Ənənəvi Azərbaycan sənətkarlığını innovativ üsullarla birləşdirməsi ilə tanınan Balabayov musiqi alətlərində sədəfdən istifadə edərək təsvirlər yaradan və bu qədim sənət növünü inqilab edən ilk usta kimi fərqlənir.",
   },
   {
     type: "heading",
@@ -74,7 +74,7 @@ export const biography: PageBlock[] = [
   },
   {
     type: "paragraph",
-    text: "Balabəyov 1984-cü ildən özünü musiqi alətlərinin yaradılması, təmiri və bədii təkmilləşdirilməsinə həsr etmişdir. Onilliklər ərzində onun sədəf və qiymətli daşlardan innovativ istifadəsi onun işini fərqləndirmişdir. Onun ağac və səslə bağlı texniki biliyi, bədii istedadı ilə birləşərək, ona vizual olaraq heyrətamiz olduğu qədər akustik cəhətdən də üstün olan alətlər hazırlamağa imkan verir.",
+    text: "Balabəyov 1984-cü ildən özünü musiqi alətlərinin yaradılması, təmiri və bədii təkmilləşdirilməsinə həsr etmişdir. Onilliklər ərzində onun sədəf və qiymətli daşlardan innovativ istifadəsi onun işini fərqləndirmişdir. Onun ağac və səslə bağlı texniki biliyi, bədii istedadı ilə birləşərək, ona vizual olaraq heyrətamiz olduğu qədər akustik cəhətdən də üstün olan alətlər hazırlamağa imkan verirdi.",
   },
   {
     type: "paragraph",
@@ -94,11 +94,11 @@ export const biography: PageBlock[] = [
   },
   {
     type: "paragraph",
-    text: "Uğurlarına baxmayaraq, Balabəyov sədəf tozu ilə işləmək nəticəsində yaranan məhdud resurslar və sağlamlıq problemləri də daxil olmaqla əhəmiyyətli problemlərlə üzləşib. Onun seminar şəraiti lazımi şəraitin olmamasından heyrətlənən Fransa səfiri kimi beynəlxalq ziyarətçilərin narahatlığına səbəb olub. Buna baxmayaraq, Balabəyov Azərbaycan incəsənətini qoruyub saxlamaq və inkişaf etdirmək üçün dərin ehtirasla öz sənətinə sadiq qalır.",
+    text: "Uğurlarına baxmayaraq, Balabəyov sədəf tozu ilə işləmək nəticəsində yaranan məhdud resurslar və sağlamlıq problemləri də daxil olmaqla əhəmiyyətli problemlərlə üzləşib. Onun seminar şəraiti lazımi şəraitin olmamasından heyrətlənən Fransa səfiri kimi beynəlxalq ziyarətçilərin narahatlığına səbəb olub. Buna baxmayaraq, Balabəyov Azərbaycan incəsənətini qoruyub saxlamaq və inkişaf etdirmək üçün dərin ehtirasla ömrünün sonunadək öz sənətinə sadiq qaldı.",
   },
   {
     type: "paragraph",
-    text: "Balabəyov öz alətlərini Azərbaycan muzeylərində görmək və gələcək nəsilləri ruhlandırmaq arzusundadır. O, öz bədii baxışlarını həyata keçirmək üçün tez-tez maddi və maddi sıxıntıları dəf edərək, yorulmadan çalışmaqda davam edir. Onun fədakarlığı Azərbaycan musiqisinin və sənətkarlığının zəngin ənənələrinin yaşamasını təmin edir.",
+    text: "Balabəyov öz alətlərini Azərbaycan muzeylərində görmək və gələcək nəsilləri ruhlandırmaq arzusunda idi. O, öz bədii baxışlarını həyata keçirmək üçün tez-tez maddi və maddi sıxıntıları dəf edərək, yorulmadan çalışırdı. Onun fədakarlığı Azərbaycan musiqisinin və sənətkarlığının zəngin ənənələrinin yaşamasını təmin edir.",
   },
 ];
 
