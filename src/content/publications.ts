@@ -4,6 +4,8 @@ export interface PublicationImage {
   alt: string;
   width: number;
   height: number;
+  /** Show at natural size, centered, instead of full width (for small images). */
+  centered?: boolean;
 }
 
 /** An outbound link found inside a paragraph, preserved from the original article. */
@@ -73,6 +75,16 @@ export const publications: Publication[] = [
       {
         type: "paragraph",
         text: "Balabəy mənim özüm üçün kəşf etdiyim, qeyri-adi insanlar içərisində əlçatmaz sənətkarlıq zirvəni fəth etmiş sənət dünyasının fatehi idi. Bu müddət ərzində Balabəyin yaradıcılıq işlərini ən yaxından izləyən sənətşünas kimi. Məqalə yazmadan öncə telefonla çox suallar verirdim Türkiyədən. Aylarla bilgilərini öyrənməyə çalışırdım, məramını, məqsədini, arzusunu, amalını bilmək istəyirdim. Sədəf işləməçiliyi ilə bağlı türk, ərəb, fars, özbək sənətkarlarının əl işlərini votsapla göndərirdim ki, heyrətləndirəm. Lakin buna nail ola bilmirdim. Göndərdiyim foto görüntülərin elmi dəyərini sənətşünas alim kimi dəyərləndirib öz mütəxəssis münasibətini bildirir, heyrətamiz elmi cavablarla məni mat edirdi. Telefonla olan bu dialoqumuz zamanı Balabəyin öz peşəsinin incəliklərinə, dərin qatlarınadək bələd olmasına heyran qalırdım. Və Balabəyin fikirləri əsasında onun sənətkarlıq məziyyətlərini üzə çıxarda bilən bir neçə məqalə yazıb Türkiyədə, Qars-Qafqaz universitetində, çalışan Professor İlkin Qulusoyun imkanlarıyla, daha sonra Azərbaycan Folklor İnstitutunun “Dədə Qorqud” jurnalında professor Ramazan Qafarlının xeyir-duası ilə 26 səhifənin hamısı (istisna olaraq) yayımlandı.",
+      },
+      {
+        type: "image",
+        image: {
+          src: "/images/pub-5-kitab-tar.webp",
+          alt: "Prof. Dr. İlqar Cəmiloğlu və Əli İmamverdinin “Türk Dünyası'nın Kültürel Değeri, Tar” kitabının üz qabığı",
+          width: 230,
+          height: 363,
+          centered: true,
+        },
       },
       {
         type: "paragraph",
