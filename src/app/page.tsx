@@ -25,7 +25,7 @@ const FEATURED = [
   },
   {
     slug: "nard",
-    src: "/images/home-work-nard.webp",
+    src: "/images/home-work-nard-2.webp",
     alt: "Sədəfli nərdin oyun xanaları və brilyantla bəzədilmiş nərd daşı",
     width: 1600,
     height: 1200,
