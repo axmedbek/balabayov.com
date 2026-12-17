@@ -51,7 +51,9 @@ export default function WorksPage() {
                           work.cover.rotate
                             ? // Portrait photo turned landscape: sized to the box's swapped sides, then rotated.
                               "absolute top-1/2 left-1/2 h-[150%] w-[66.667%] max-w-none -translate-x-1/2 -translate-y-1/2 -rotate-90 object-cover transition-transform duration-500 group-hover:scale-[1.02]"
-                            : "h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                            : work.cover.contain
+                              ? "h-full w-full bg-[#2b2d2e] object-contain transition-transform duration-500 group-hover:scale-[1.02]"
+                              : "h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
                         }
                       />
                     ) : (

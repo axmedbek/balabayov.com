@@ -8,6 +8,8 @@ export interface WorkImage {
   overlay?: string;
   /** Covers only: turn a portrait photo 90° counter-clockwise so the works-list card is landscape. */
   rotate?: 90;
+  /** Covers only: show the whole photo inside the card instead of cropping it (for round or tall objects). */
+  contain?: boolean;
 }
 
 /** A block of a work's detail page — either prose or a run of images. */
@@ -37,6 +39,35 @@ export interface Work {
 }
 
 const allWorks: Work[] = [
+  {
+    slug: "qaval",
+    title: "Qaval (2006–2007)",
+    year: 2007,
+    summary: "Çənbəri sədəf mozaikası ilə örtülmüş, zəngləri incə metal halqalardan olan qaval.",
+    cover: {
+      src: "/images/work-qaval-2.webp",
+      alt: "Sədəflə bəzədilmiş qaval",
+      width: 1200,
+      height: 1800,
+      contain: true,
+    },
+    blocks: [
+      {
+        type: "text",
+        body: [
+          "Usta Balabəy bu qaval üzərində 2006–2007-ci illərdə işləyib. Qavalın taxta çənbəri bütövlükdə sədəflə örtülüb: üz tərəfdə pullu, balıq pulcuğunu xatırladan sədəf mozaikası, yan tərəfdə isə gül naxışlı sədəf zolağı və onu haşiyələyən incə nəbati ornament işlənib. Çənbərin daxilinə sıra ilə metal halqalar bərkidilib; qaval çalınanda onların cingiltisi dərinin səsini tamamlayır.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-qaval-1.webp", alt: "Sədəfli qaval, ümumi görünüş", width: 720, height: 1080 },
+          { src: "/images/work-qaval-2.webp", alt: "Sədəfli qaval, öndən görünüş", width: 1200, height: 1800 },
+          { src: "/images/work-qaval-3.webp", alt: "Qavalın sədəfli çənbəri və metal halqaları, yaxın plan", width: 1200, height: 1800 },
+        ],
+      },
+    ],
+  },
   {
     slug: "louvre-tar",
     title: "Luvr muzeyindəki tar (1993)",
@@ -520,7 +551,7 @@ const allWorks: Work[] = [
 ];
 
 /** Display order on the works page; works not listed here follow at the end. */
-const ORDER = ["louvre-tar", "khamsa-of-nizami", "fuzuli-kamancha", "nard"];
+const ORDER = ["louvre-tar", "khamsa-of-nizami", "fuzuli-kamancha", "qaval", "nard"];
 
 const rank = (slug: string) => {
   const i = ORDER.indexOf(slug);
