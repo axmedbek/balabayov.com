@@ -73,28 +73,50 @@ export default function HomePage() {
             <h2 className="type-h2 text-ink">Seçilmiş əsərlər</h2>
           </Reveal>
 
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 xl:grid-cols-5 xl:auto-rows-[200px] xl:gap-[25px]">
-            {FEATURED.map((tile) => (
-              <Reveal
-                key={tile.src}
-                direction={tile.reveal}
-                className={tile.className}
-              >
-                <Link
-                  href={getWork(tile.slug) ? `/works/${tile.slug}` : "/works"}
-                  className="group block h-full w-full overflow-hidden"
+          <div className="grid grid-cols-1 gap-x-5 gap-y-10 sm:grid-cols-2 xl:grid-cols-5 xl:auto-rows-[230px] xl:gap-x-[25px] xl:gap-y-[40px]">
+            {FEATURED.map((tile) => {
+              const work = getWork(tile.slug);
+              const href = work ? `/works/${tile.slug}` : "/works";
+
+              return (
+                <Reveal
+                  key={tile.src}
+                  direction={tile.reveal}
+                  className={tile.className}
                 >
-                  <Image
-                    src={tile.src}
-                    alt={tile.alt}
-                    width={tile.width}
-                    height={tile.height}
-                    sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 60vw"
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
-                  />
-                </Link>
-              </Reveal>
-            ))}
+                  <article className="flex h-full flex-col gap-4">
+                    <Link
+                      href={href}
+                      className="group block aspect-[3/2] w-full overflow-hidden xl:aspect-auto xl:min-h-0 xl:flex-1"
+                    >
+                      <Image
+                        src={tile.src}
+                        alt={tile.alt}
+                        width={tile.width}
+                        height={tile.height}
+                        sizes="(max-width: 640px) 100vw, (max-width: 1280px) 50vw, 60vw"
+                        className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                      />
+                    </Link>
+
+                    <div className="flex flex-wrap items-baseline justify-between gap-x-6 gap-y-1">
+                      <h3 className="type-body text-ink">
+                        <Link href={href} className="transition-colors hover:text-white">
+                          {work?.title ?? tile.alt}
+                        </Link>
+                      </h3>
+                      <Link
+                        href={href}
+                        className="type-nav inline-flex shrink-0 items-center gap-2 text-ink underline-offset-4 transition-colors hover:text-white hover:underline"
+                      >
+                        Ətraflı bax
+                        <span aria-hidden>→</span>
+                      </Link>
+                    </div>
+                  </article>
+                </Reveal>
+              );
+            })}
           </div>
         </section>
 
