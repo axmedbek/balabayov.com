@@ -35,7 +35,7 @@ export const works: Work[] = [
     summary:
       'Nizami Gəncəvinin beş ölməz poeması ("Sirlər Xəzinəsi", "Xosrov və Şirin", "Leyli və Məcnun", "Yeddi Gözəl", "İskəndərnamə") sədəflə naxışlanmışdır.',
     materials:
-      "Qoz ağacı, sədəf anası, qızıl, qara və ağ brilyant və yaqut (yaqut daşları).",
+      "Qoz ağacı, sədəf, qızıl, qara və ağ brilyant və yaqut (yaqut daşları).",
     cover: {
       src: "/images/work-khamsa-cover.jpeg",
       alt: "Nizaminin Xəmsəsi ilə bəzədilmiş sədəfli tar",
@@ -47,7 +47,7 @@ export const works: Work[] = [
         type: "text",
         body: [
           'Nizami Gəncəvinin beş ölməz poeması ("Sirlər Xəzinəsi", "Xosrov və Şirin", "Leyli və Məcnun", "Yeddi Gözəl", "İskəndərnamə") sədəflə naxışlanmışdır. Bu şah əsər ayrı-ayrılıqda əl ilə kəsilmiş sədəf parçaları ilə bəzədilib. Bir sözlə, ilkin ideya və dizayndan tutmuş rəsm, əl işi və kəsim işlərinə qədər hər bir detal 2005-ci ildə Balabəy Balabəyov tərəfindən icra edilmişdir. Bu sənət əsərinin tamamlanması bir ildən çox vaxt apardı.',
-          "Materiallar: Qoz ağacı, sədəf anası, qızıl, qara və ağ brilyant və yaqut (yaqut daşları).",
+          "Materiallar: Qoz ağacı, sədəf, qızıl, qara və ağ brilyant və yaqut (yaqut daşları).",
           "Nizaminin Xəmsəsi ilə bəzədilmiş tar.",
         ],
       },
