@@ -6,7 +6,7 @@ import { HomeHero } from "@/components/HomeHero";
 import { ProseBlocks } from "@/components/ProseBlocks";
 import { Reveal } from "@/components/Reveal";
 import { aboutIntro } from "@/content/pages";
-import { works } from "@/content/works";
+import { getWork } from "@/content/works";
 
 /**
  * The featured grid on the home page. Each tile spans a different number of
@@ -49,7 +49,8 @@ const FEATURED = [
 ];
 
 export default function HomePage() {
-  const firstWork = works[0];
+  // The featured photos are of the Khamsa tar, so the tiles open that work.
+  const firstWork = getWork("khamsa-of-nizami");
 
   return (
     <div className="mx-auto w-full max-w-[1300px] px-5 md:px-[30px] xl:px-10">

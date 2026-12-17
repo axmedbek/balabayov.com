@@ -12,7 +12,15 @@ export interface WorkImage {
 
 /** A block of a work's detail page — either prose or a run of images. */
 export type WorkBlock =
-  | { type: "text"; heading?: string; body: string[] }
+  | {
+      type: "text";
+      heading?: string;
+      body: string[];
+      /** Show the paragraphs as a quotation (e.g. the master's own words). */
+      quote?: boolean;
+      /** Optional external link shown under the paragraphs. */
+      link?: { href: string; label: string };
+    }
   | { type: "gallery"; images: WorkImage[] };
 
 export interface Work {
@@ -23,11 +31,50 @@ export interface Work {
   summary: string;
   /** Omit when the materials are not known. */
   materials?: string;
-  cover: WorkImage;
+  /** Omit when there is no photo yet; the works list then shows a plain card. */
+  cover?: WorkImage;
   blocks: WorkBlock[];
 }
 
-export const works: Work[] = [
+const allWorks: Work[] = [
+  {
+    slug: "louvre-tar",
+    title: "Luvr muzeyindəki tar",
+    year: 1993,
+    summary:
+      "Heydər Əliyevin Fransa prezidenti Fransua Mitterana bağışladığı, hazırda Parisdəki Luvr muzeyinin kolleksiyasında saxlanılan sədəfli tar.",
+    materials: "Ağac, sədəf, məxmər, dəri.",
+    blocks: [
+      {
+        type: "text",
+        body: [
+          "Usta Balabəyin sədəflə işlədiyi bu tar ölkə başçısı Heydər Əliyev tərəfindən Fransa prezidenti Fransua Mitterana bağışlanıb. Hazırda alət Parisdəki Luvr muzeyinin İslam incəsənəti şöbəsinin kolleksiyasında, AFI 1868 inventar nömrəsi ilə saxlanılır. Muzeyin kataloqunda tarın təxminən 1993-cü ildə hazırlandığı göstərilir.",
+          "Materiallar: Ağac, sədəf, məxmər, dəri.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Ustanın öz sözləri",
+        quote: true,
+        body: [
+          "Sədəflə işlədiyim tarı satmaq üçün bütün muzeylərimizə baş çəkdim. Çünki istərdim ki, o alət başqa ölkələrin muzeyinə düşsün. Hətta dəfələrlə ucuz qiymətə satmağa belə razı idim. Muzeylərdə baxdılar, bəyəndilər. Qaytarıb özümə verib \"almaq üçün imkanımız yoxdur\" dedilər. Hazırda ölkə başçısı Heydər Əliyev tərəfindən Mitterana bağışlanan o alət Fransanın Luvr muzeyində saxlanılır.",
+          "Bundan sonra fransızların həmin tardan çox xoşları gəldiyi üçün mənimlə maraqlanmışdılar. Fransanın Azərbaycandakı səfiri özü bizə gəldi. Yerim olmadığı üçün evdə çalışıram. Əslində orada çalışmaq çox çətindir. Fransa səfiri bu şəraitə baxıb təəccübləndi: \"İnana bilmirəm ki, o cür alət bu şəraitdə hazırlanıb\" dedi.",
+          "Respublikamızda isə mənimlə maraqlanan olmadı…",
+        ],
+      },
+      {
+        type: "text",
+        heading: "Müəllifliyin tanınması uğrunda",
+        body: [
+          "Luvr muzeyinin kataloqunda tarın mənşəyi \"İran dünyası – Qafqaz\" (Monde iranien – Caucase) kimi göstərilir, ustanın adı isə qeyd olunmayıb. Balabəy Balabəyov ömrünün son illərində muzeylə əlaqə saxlamağa, kataloqda bu alətin məhz Azərbaycan ustası tərəfindən yaradıldığının yazılmasına çalışdı. Lakin ölkədə bu məsələ ilə maraqlanan, ona əhəmiyyət verən olmadı.",
+        ],
+        link: {
+          href: "https://collections.louvre.fr/en/ark:/53355/cl010316615",
+          label: "Tarı Luvr muzeyinin kataloqunda görün",
+        },
+      },
+    ],
+  },
   {
     slug: "khamsa-of-nizami",
     title: "Nizaminin Xəmsəsi (2005)",
@@ -436,5 +483,15 @@ export const works: Work[] = [
     ],
   },
 ];
+
+/** Display order on the works page; works not listed here follow at the end. */
+const ORDER = ["louvre-tar", "khamsa-of-nizami", "fuzuli-kamancha", "nard"];
+
+const rank = (slug: string) => {
+  const i = ORDER.indexOf(slug);
+  return i === -1 ? ORDER.length : i;
+};
+
+export const works: Work[] = [...allWorks].sort((a, b) => rank(a.slug) - rank(b.slug));
 
 export const getWork = (slug: string) => works.find((w) => w.slug === slug);

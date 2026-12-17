@@ -30,7 +30,7 @@ export async function generateMetadata({
       url: `${site.url}/works/${work.slug}`,
       title: `${work.title} | ${site.name}`,
       description: work.summary,
-      images: [work.cover.src],
+      images: [work.cover?.src ?? "/images/og-image.png"],
     },
   };
 }
@@ -54,7 +54,7 @@ export default async function WorkDetailPage({
     artform: "Sədəf işləmə (mother-of-pearl inlay)",
     ...(work.materials ? { artMedium: work.materials } : {}),
     ...(work.year ? { dateCreated: String(work.year) } : {}),
-    image: `${site.url}${work.cover.src}`,
+    ...(work.cover ? { image: `${site.url}${work.cover.src}` } : {}),
     creator: {
       "@type": "Person",
       name: site.name,
@@ -81,11 +81,31 @@ export default async function WorkDetailPage({
                 {block.heading ? (
                   <h2 className="type-h3 pt-6 text-ink">{block.heading}</h2>
                 ) : null}
-                {block.body.map((paragraph, i) => (
-                  <p key={i} className="type-body">
-                    {paragraph}
-                  </p>
-                ))}
+                {block.quote ? (
+                  <blockquote className="flex flex-col gap-5 border-l-2 border-ink/40 pl-6 italic">
+                    {block.body.map((paragraph, i) => (
+                      <p key={i} className="type-body">
+                        {paragraph}
+                      </p>
+                    ))}
+                  </blockquote>
+                ) : (
+                  block.body.map((paragraph, i) => (
+                    <p key={i} className="type-body">
+                      {paragraph}
+                    </p>
+                  ))
+                )}
+                {block.link ? (
+                  <a
+                    href={block.link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="type-body text-ink underline underline-offset-4 transition-colors hover:text-white"
+                  >
+                    {block.link.label} ↗
+                  </a>
+                ) : null}
               </div>
             ) : (
               <div

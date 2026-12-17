@@ -40,19 +40,27 @@ export default function WorksPage() {
                     href={`/works/${work.slug}`}
                     className="group relative block aspect-[3/2] overflow-hidden"
                   >
-                    <Image
-                      src={work.cover.src}
-                      alt={work.cover.alt}
-                      width={work.cover.width}
-                      height={work.cover.height}
-                      sizes="(max-width: 768px) 100vw, 50vw"
-                      className={
-                        work.cover.rotate
-                          ? // Portrait photo turned landscape: sized to the box's swapped sides, then rotated.
-                            "absolute top-1/2 left-1/2 h-[150%] w-[66.667%] max-w-none -translate-x-1/2 -translate-y-1/2 -rotate-90 object-cover transition-transform duration-500 group-hover:scale-[1.02]"
-                          : "h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
-                      }
-                    />
+                    {work.cover ? (
+                      <Image
+                        src={work.cover.src}
+                        alt={work.cover.alt}
+                        width={work.cover.width}
+                        height={work.cover.height}
+                        sizes="(max-width: 768px) 100vw, 50vw"
+                        className={
+                          work.cover.rotate
+                            ? // Portrait photo turned landscape: sized to the box's swapped sides, then rotated.
+                              "absolute top-1/2 left-1/2 h-[150%] w-[66.667%] max-w-none -translate-x-1/2 -translate-y-1/2 -rotate-90 object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                            : "h-full w-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+                        }
+                      />
+                    ) : (
+                      // No photo yet: a quiet text card in the same 3:2 frame.
+                      <div className="flex h-full w-full flex-col items-center justify-center gap-3 border border-ink/30 p-8 text-center transition-colors duration-500 group-hover:border-ink/60">
+                        <span className="type-h3 text-ink">{work.title}</span>
+                        {work.year ? <span className="type-body">{work.year}</span> : null}
+                      </div>
+                    )}
                   </Link>
 
                   <div className="flex flex-col gap-3">
