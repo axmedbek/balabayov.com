@@ -39,17 +39,46 @@ export interface Work {
 const allWorks: Work[] = [
   {
     slug: "louvre-tar",
-    title: "Luvr muzeyindəki tar",
+    title: "Luvr muzeyindəki tar (1993)",
     year: 1993,
     summary:
       "Heydər Əliyevin Fransa prezidenti Fransua Mitterana bağışladığı, hazırda Parisdəki Luvr muzeyinin kolleksiyasında saxlanılan sədəfli tar.",
     materials: "Ağac, sədəf, məxmər, dəri.",
+    cover: {
+      src: "/images/work-louvre-1.webp",
+      alt: "Luvr muzeyində saxlanılan, Balabəy Balabəyovun 1993-cü ildə hazırladığı sədəfli tar",
+      width: 1600,
+      height: 1240,
+    },
     blocks: [
       {
         type: "text",
         body: [
-          "Usta Balabəyin sədəflə işlədiyi bu tar ölkə başçısı Heydər Əliyev tərəfindən Fransa prezidenti Fransua Mitterana bağışlanıb. Hazırda alət Parisdəki Luvr muzeyinin İslam incəsənəti şöbəsinin kolleksiyasında, AFI 1868 inventar nömrəsi ilə saxlanılır. Muzeyin kataloqunda tarın təxminən 1993-cü ildə hazırlandığı göstərilir.",
+          "Usta Balabəyin 1993-cü ildə sədəflə işlədiyi bu tar ölkə başçısı Heydər Əliyev tərəfindən Fransa prezidenti Fransua Mitterana bağışlanıb. Hazırda alət Parisdəki Luvr muzeyinin İslam incəsənəti şöbəsinin kolleksiyasında, AFI 1868 inventar nömrəsi ilə saxlanılır.",
           "Materiallar: Ağac, sədəf, məxmər, dəri.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-louvre-1.webp", alt: "Tarın ümumi görünüşü", width: 1600, height: 1240 },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Tarın üzərində Azərbaycan",
+        body: [
+          "Usta bu tarın çanağını bütövlükdə Azərbaycana həsr edib. Üst hissədə Qobustan qayaüstü təsvirləri, onun altında isə tonqal ətrafında yallı gedən insanlar işlənib. Aşağı hissədə Bakının neft buruqları və neft nasosu, yan tərəflərdə Xəzərin balığı, buğda sünbülü, üzüm salxımları və pambıq gülləri təsvir olunub.",
+          'Çanağın arxa tərəfində Xəzərin dalğaları üzərində Qız qalası və altında sədəflə yazılmış "BAKI-93" sözləri var. Bu yazı alətin harada və nə vaxt yarandığını öz üzərində daşıyır.',
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-louvre-2.webp", alt: "Çanağın önü: yuxarıda Qobustan təsvirləri və yallı, aşağıda neft buruqları", width: 982, height: 1548 },
+          { src: "/images/work-louvre-5.webp", alt: 'Xəzərin dalğaları üzərində Qız qalası və "BAKI-93" yazısı', width: 1600, height: 1282 },
+          { src: "/images/work-louvre-3.webp", alt: "Çanağın yan tərəfi: balıq və buğda sünbülü", width: 1600, height: 954 },
+          { src: "/images/work-louvre-4.webp", alt: "Çanağın yan tərəfi: üzüm salxımları və pambıq gülləri", width: 1600, height: 1078 },
         ],
       },
       {
@@ -66,12 +95,18 @@ const allWorks: Work[] = [
         type: "text",
         heading: "Müəllifliyin tanınması uğrunda",
         body: [
-          "Luvr muzeyinin kataloqunda tarın mənşəyi \"İran dünyası – Qafqaz\" (Monde iranien – Caucase) kimi göstərilir, ustanın adı isə qeyd olunmayıb. Balabəy Balabəyov ömrünün son illərində muzeylə əlaqə saxlamağa, kataloqda bu alətin məhz Azərbaycan ustası tərəfindən yaradıldığının yazılmasına çalışdı. Lakin ölkədə bu məsələ ilə maraqlanan, ona əhəmiyyət verən olmadı.",
+          "Luvr muzeyinin kataloqunda tarın mənşəyi \"İran dünyası – Qafqaz\" (Monde iranien – Caucase) kimi göstərilir, ustanın adı isə qeyd olunmayıb. Balabəy Balabəyov ömrünün son illərində muzeylə əlaqə saxlamağa, kataloqda bu alətin məhz Azərbaycan ustası tərəfindən yaradıldığının yazılmasına çalışdı. Lakin ölkədə bu məsələ ilə maraqlanan, ona əhəmiyyət verən olmadı. Halbuki tarın üzərindəki "BAKI-93" yazısı onun Azərbaycanda yaradıldığını özü göstərir.",
         ],
         link: {
           href: "https://collections.louvre.fr/en/ark:/53355/cl010316615",
           label: "Tarı Luvr muzeyinin kataloqunda görün",
         },
+      },
+      {
+        type: "text",
+        body: [
+          "Fotolar: © 2010 Musée du Louvre, Dist. GrandPalaisRmn / Claire Tabbagh. Mənbə: collections.louvre.fr/ark:/53355/cl010316615",
+        ],
       },
     ],
   },
