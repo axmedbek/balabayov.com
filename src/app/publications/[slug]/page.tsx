@@ -158,6 +158,29 @@ export default async function PublicationDetailPage({
                     </Reveal>
                   );
 
+                case "author":
+                  return (
+                    <Reveal key={index} className="py-4">
+                      <div className="flex max-w-[900px] items-center gap-6">
+                        <Image
+                          src={block.image.src}
+                          alt={block.image.alt}
+                          width={block.image.width}
+                          height={block.image.height}
+                          sizes="160px"
+                          className="h-auto w-[120px] shrink-0 sm:w-[160px]"
+                        />
+                        <div className="flex flex-col gap-2">
+                          {block.lines.map((line, i) => (
+                            <p key={i} className="type-body">
+                              {line}
+                            </p>
+                          ))}
+                        </div>
+                      </div>
+                    </Reveal>
+                  );
+
                 case "source":
                   return (
                     <p key={index} className="type-body max-w-[900px]">
