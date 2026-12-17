@@ -53,16 +53,15 @@ export const works: Work[] = [
       },
       {
         type: "text",
-        heading: '1. "Yeddi gözəl": Bəhram və Fitnə ovda',
+        heading: '1. "Sirlər xəzinəsi": Ənuşirəvan və bayquşlar',
         body: [
-          'Bəhram şah ovda kənizi Fitnənin gözü qarşısında ceyranın ayağını oxla qulağına tikir. Fitnə isə bunu möcüzə yox, məşqin nəticəsi adlandırır və hökmdarın qəzəbinə gəlir. Usta bu səhnəni çanağın aşağı hissəsində işləyib: ata minmiş Bəhram, yanında Fitnə, ox dəymiş ceyranlar və axan çay.',
+          'Ənuşirəvan vəziri ilə ova çıxarkən xaraba bir kəndin yanından keçir. Orada iki bayquş söhbət edir: biri qızını o birinin oğluna verir və başlıq olaraq bir neçə xaraba kənd istəyir. O biri isə cavab verir ki, şah zülmünü davam etdirsə, ona yüz xaraba kənd də verə bilər. Vəzir bu söhbəti şaha açanda Ənuşirəvan xəcalət çəkir və ədalətə üz tutur. Usta səhnəni ay və ulduzlu gecə səmasının altında işləyib: atlı şah və vəzir, xarabalığın üstündə iki bayquş.',
         ],
       },
       {
         type: "gallery",
         images: [
-          { src: "/images/work-khamsa-1.jpeg", alt: '"Yeddi gözəl": Bəhram və Fitnə ovda, sədəf səhnə', width: 694, height: 1040 },
-          { src: "/images/work-khamsa-2.jpeg", alt: "Tarın çanağı: yuxarıda saray səhnəsi, aşağıda Bəhram və Fitnə ovda", width: 694, height: 1040 },
+          { src: "/images/work-khamsa-n10.webp", alt: '"Sirlər xəzinəsi": atlı Ənuşirəvan və vəziri, xarabalıqda iki bayquş', width: 1200, height: 900 },
         ],
       },
       {
@@ -76,6 +75,7 @@ export const works: Work[] = [
         type: "gallery",
         images: [
           { src: "/images/work-khamsa-7.jpeg", alt: '"Xosrov və Şirin": Xosrov Şirini bulaqda görür, sədəf səhnə', width: 4000, height: 3000 },
+          { src: "/images/work-khamsa-n02.webp", alt: "Bulaqda çimən Şirin və atlı Xosrov, çanağın yan tərəfi", width: 1200, height: 900 },
         ],
       },
       {
@@ -89,30 +89,104 @@ export const works: Work[] = [
         type: "gallery",
         images: [
           { src: "/images/work-khamsa-6.jpeg", alt: "Fərhad Bisütunda, atlı Şirin və Kərpickəsən kişi, sədəf səhnələr", width: 4000, height: 3000 },
+          { src: "/images/work-khamsa-n05.webp", alt: "Çanağın arxa üzü: solda Fərhad və Şirin, sağda Kərpickəsən kişi", width: 1200, height: 900 },
+          { src: "/images/work-khamsa-n03.webp", alt: "Bisütun dağını çapan Fərhad və atlı Şirin, yaxın plan", width: 1200, height: 900 },
+          { src: "/images/work-khamsa-n04.webp", alt: "Kərpickəsən kişi və gənc, yaxın plan", width: 1200, height: 900 },
         ],
       },
       {
         type: "text",
-        heading: '4. "Leyli və Məcnun": Məcnunun Kəbə ziyarəti',
+        heading: '4. "Xosrov və Şirin": saray məclisi',
         body: [
-          "Bu səhnə tarın qolunda, pərdələrin arasında işlənib. Atası Məcnunu eşqdən qurtarmaq üçün Kəbəyə aparır, Məcnun isə orada eşqinin azalmasını yox, artmasını diləyir. Səhnədə əsalı ata, Məcnun, xurma ağacları və Kəbə görünür.",
+          "Xosrovun sarayındakı məclislər poemada Barbəd və Nəkisa kimi məşhur musiqiçilərin ifası ilə keçir. Bu səhnədə taclı hökmdar və xanım sütunlu eyvanda oturub, önlərində meyvə və daş-qaşla dolu qablar var. Ətrafda çəng, dəf və saz çalan musiqiçilər əyləşib, səhnənin arxasında isə ay və ulduzlu gecə səması görünür.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-khamsa-n12.webp", alt: "Sütunlu eyvanda taclı hökmdar və xanım, ətrafda çəng, dəf və saz çalan musiqiçilər", width: 1200, height: 900 },
+        ],
+      },
+      {
+        type: "text",
+        heading: '5. "Leyli və Məcnun": Məcnun vəhşi heyvanlar arasında',
+        body: [
+          "Eşqindən səhraya düşən Məcnun vəhşi heyvanlarla dostlaşır: şir və ceyranlar onun yanından ayrılmır. Səhnənin bir tərəfində heyvanların arasında dayanan Məcnun, digər tərəfində çadırda oturan Leyli təsvir olunub. Ayrı düşmüş iki aşiq burada eyni səhnədə, bir ağacın iki tərəfində görünür.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-khamsa-n11.webp", alt: "Şir və ceyranlar arasında Məcnun, çadırda Leyli", width: 1200, height: 900 },
+        ],
+      },
+      {
+        type: "text",
+        heading: '6. "Leyli və Məcnun": Məcnunun Kəbə ziyarəti',
+        body: [
+          "Bu səhnə tarın qolunda, pərdələrin arasında işlənib. Atası Məcnunu eşqdən qurtarmaq üçün Kəbəyə aparır, Məcnun isə orada eşqinin azalmasını yox, artmasını diləyir. Səhnədə əsalı ata, Məcnun, xurma ağacları və Kəbə görünür, qolun digər hissəsində isə dəvə karvanı və zəvvarlar işlənib.",
         ],
       },
       {
         type: "gallery",
         images: [
           { src: "/images/work-khamsa-5.jpeg", alt: "Tarın qolunda Məcnunun Kəbə ziyarəti səhnəsi", width: 1040, height: 694 },
+          { src: "/images/work-khamsa-n06.webp", alt: "Tarın qolunda zəvvarlar və xurma ağacları, yaxın plan", width: 1200, height: 1600 },
+          { src: "/images/work-khamsa-n07.webp", alt: "Tarın qolunda dəvə karvanı və zəvvarlar", width: 1200, height: 1600 },
+        ],
+      },
+      {
+        type: "text",
+        heading: '7. "Yeddi gözəl": Bəhram və Fitnə ovda',
+        body: [
+          'Bəhram şah ovda kənizi Fitnənin gözü qarşısında ceyranın ayağını oxla qulağına tikir. Fitnə isə bunu möcüzə yox, məşqin nəticəsi adlandırır və hökmdarın qəzəbinə gəlir. Usta bu səhnəni çanağın aşağı hissəsində işləyib: ata minmiş Bəhram, yanında Fitnə, ox dəymiş ceyranlar və axan çay.',
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-khamsa-1.jpeg", alt: '"Yeddi gözəl": Bəhram və Fitnə ovda, sədəf səhnə', width: 694, height: 1040 },
+          { src: "/images/work-khamsa-2.jpeg", alt: "Tarın çanağı: yuxarıda saray səhnəsi, aşağıda Bəhram və Fitnə ovda", width: 694, height: 1040 },
+          { src: "/images/work-khamsa-n01.webp", alt: "Bəhram və Fitnə ovda, çanağın aşağı hissəsi", width: 1200, height: 1600 },
+        ],
+      },
+      {
+        type: "text",
+        heading: '8. "Yeddi gözəl": Bəhram və çoban',
+        body: [
+          "Bəhram ovdan qayıdarkən bir çobanın itini ağacdan asdığını görür. Çoban izah edir ki, sürünü qoruması lazım olan it dişi canavarla əlbir olub qoyunları ona yedirdirmiş. Bu əhvalat Bəhramın gözünü açır: o, öz vəzirinin də xəyanət edib xalqı soyduğunu anlayır və ölkədə ədaləti bərpa edir. Səhnədə atlı Bəhram, əsalı qoca çoban, ağacdan asılmış it və qoyunlar təsvir olunub.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-khamsa-n08.webp", alt: "Atlı Bəhram, qoca çoban, ağacdan asılmış it və qoyunlar, yaxın plan", width: 1200, height: 900 },
+          { src: "/images/work-khamsa-n09.webp", alt: "Bəhram və çoban səhnəsi çanağın yan tərəfində", width: 1200, height: 900 },
+        ],
+      },
+      {
+        type: "text",
+        heading: '9. "İskəndərnamə": İskəndər və alimlər',
+        body: [
+          '"İskəndərnamə"də İskəndər dövrün alim və filosoflarını ətrafına toplayıb onlarla dünyanın yaranışı, hikmət və ədalət haqqında söhbət edir. Çanağın yuxarı hissəsində taxtda oturan hökmdar və onun qarşısında əlində kitab tutan müdrik qocalar bu hikmət məclisini canlandırır.',
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-khamsa-n13.webp", alt: "Taxtda oturan hökmdar və qarşısında kitablı alimlər, çanağın yuxarı hissəsi", width: 1200, height: 900 },
         ],
       },
       {
         type: "text",
         heading: "Kəllədə Nizaminin portreti",
-        body: ["Tarın kəlləsini Nizami Gəncəvinin qızıldan işlənmiş portreti bəzəyir."],
+        body: ["Tarın kəlləsini Nizami Gəncəvinin qızıldan işlənmiş portreti bəzəyir. Aşıqlar və kəllənin yan tərəfləri də sədəf torla örtülüb."],
       },
       {
         type: "gallery",
         images: [
           { src: "/images/work-khamsa-4.jpeg", alt: "Tarın kəlləsində Nizami Gəncəvinin qızıl portreti", width: 694, height: 1040 },
+          { src: "/images/work-khamsa-n19.webp", alt: "Tarın kəlləsi və sədəfli aşıqları, yandan görünüş", width: 1200, height: 900 },
         ],
       },
       {
@@ -149,6 +223,13 @@ export const works: Work[] = [
         type: "gallery",
         images: [
           { src: "/images/work-khamsa-3.jpeg", alt: "Nizaminin Xəmsəsi ilə bəzədilmiş sədəfli tarın ümumi görünüşü", width: 1040, height: 694 },
+          { src: "/images/work-khamsa-n17.webp", alt: "Tarın tam boyu, öndən görünüş", width: 1200, height: 1600 },
+          { src: "/images/work-khamsa-n18.webp", alt: "Tarın yandan görünüşü", width: 1200, height: 1799 },
+          { src: "/images/work-khamsa-n14.webp", alt: "Tarın çanağı öndən: yuxarıda alimlər məclisi, aşağıda Bəhram ovda", width: 1200, height: 1600 },
+          { src: "/images/work-khamsa-n15.webp", alt: "Çanağın bir yanı: Leyli və Məcnun, Bəhram və çoban", width: 1200, height: 900 },
+          { src: "/images/work-khamsa-n16.webp", alt: "Çanağın digər yanı: saray məclisi və Ənuşirəvan", width: 1200, height: 900 },
+          { src: "/images/work-khamsa-n23.webp", alt: "Uzadılmış tar, ümumi görünüş", width: 1200, height: 900 },
+          { src: "/images/work-khamsa-n20.webp", alt: "Tarın qolunun yan tərəfində nəbati sədəf naxışlar", width: 1200, height: 900 },
         ],
       },
     ],
