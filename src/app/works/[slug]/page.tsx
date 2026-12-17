@@ -78,6 +78,9 @@ export default async function WorkDetailPage({
           {work.blocks.map((block, index) =>
             block.type === "text" ? (
               <div key={index} className="flex max-w-[900px] flex-col gap-5">
+                {block.heading ? (
+                  <h2 className="type-h3 pt-6 text-ink">{block.heading}</h2>
+                ) : null}
                 {block.body.map((paragraph, i) => (
                   <p key={i} className="type-body">
                     {paragraph}

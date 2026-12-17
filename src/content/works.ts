@@ -10,7 +10,7 @@ export interface WorkImage {
 
 /** A block of a work's detail page — either prose or a run of images. */
 export type WorkBlock =
-  | { type: "text"; body: string[] }
+  | { type: "text"; heading?: string; body: string[] }
   | { type: "gallery"; images: WorkImage[] };
 
 export interface Work {
@@ -209,32 +209,85 @@ export const works: Work[] = [
       {
         type: "text",
         body: [
-          'Bu kamança Məhəmməd Füzulinin "Leyli və Məcnun" poeması mövzusunda bəzədilib. Çanağın üzərində poemanın beş tanınmış səhnəsi sədəf mozaikası ilə canlandırılıb. Səhnələrin arasını incə sədəf naxışları birləşdirir, qolu və kəlləsi də eyni ustalıqla işlənib.',
-          "Çanaqdakı səhnələr:",
-          "1. Məcnun ceyranla: Məcnun ovçunun tələsinə düşmüş ceyranı azad edir, çünki onun gözlərində Leylinin gözlərini görür.",
-          "2. Leyli şam və pərvanə ilə: gecə vaxtı Leyli yanan şamın qarşısında oturub şama və pərvanəyə xitab edir; pərvanənin şama yanması kimi o da eşqdən yanır.",
-          "3. Məcnun zəncirli halda Leylinin obasında: bir qarı zəncirə bağlanmış Məcnunu dilənçi kimi Leylinin çadırına gətirir.",
-          "4. Məcnunun Kəbə ziyarəti: atası oğlunu eşqdən qurtarmaq üçün Kəbəyə aparır, Məcnun isə eşqinin azalmasını yox, artmasını diləyir.",
-          "5. Məcnun Leylinin qəbri üstündə: Leylinin ölüm xəbərini eşidən Məcnun onun məzarına gəlir, qəbri qucaqlayıb orada can verir.",
+          'Bu kamança Məhəmməd Füzulinin "Leyli və Məcnun" poeması mövzusunda bəzədilib. Çanağın üzərində poemanın beş tanınmış səhnəsi sədəf mozaikası ilə canlandırılıb; aşağıda hər səhnə ayrıca təqdim olunur. Səhnələrin arasını incə sədəf naxışları birləşdirir, qolu və kəlləsi də eyni ustalıqla işlənib.',
           'Kamança ustanın məşhur üçlüyünün bir hissəsidir: Nizami Gəncəvinin "Xəmsə"si ilə bəzədilmiş tar, Füzulinin yaradıcılığından ilhamlanan bu kamança və "Kitabi-Dədə Qorqud" dastanlarını canlandıran saz.',
           "Materiallar: Qoz ağacı, sədəf, brilyant, qızıl.",
+        ],
+      },
+      {
+        type: "text",
+        heading: "1. Məcnun və ceyran",
+        body: [
+          "Leylidən ayrı düşən Məcnun insanlardan uzaqlaşıb səhralara üz tutur, vəhşi heyvanlarla dostlaşır. Bir gün ovçunun tələsinə düşmüş ceyranı görür və onu azad etdirir, çünki ceyranın gözləri ona Leylinin gözlərini xatırladır. Usta bu səhnəni ay işığında, xurma ağacları arasında ceyranı mehribanlıqla oxşayan Məcnunla təsvir edib.",
         ],
       },
       {
         type: "gallery",
         images: [
           { src: "/images/work-kamancha-05.webp", alt: "Məcnun ceyranla, sədəf səhnə", width: 1200, height: 1600 },
-          { src: "/images/work-kamancha-08.webp", alt: "Leyli şam və pərvanə ilə, sədəf səhnə", width: 1200, height: 1600 },
-          { src: "/images/work-kamancha-07.webp", alt: "Leyli şam və pərvanə ilə, çanağın ümumi görünüşü", width: 1200, height: 1600 },
-          { src: "/images/work-kamancha-10.webp", alt: "Məcnun zəncirli halda Leylinin obasında, sədəf səhnə", width: 1200, height: 1600 },
-          { src: "/images/work-kamancha-16.webp", alt: "Məcnunun Kəbə ziyarəti, sədəf səhnə", width: 1200, height: 1800 },
-          { src: "/images/work-kamancha-09.webp", alt: "Məcnun Leylinin qəbri üstündə, sədəf səhnə", width: 1200, height: 1600 },
-          { src: "/images/work-kamancha-19.webp", alt: "Məcnun Leylinin qəbri üstündə, yaxın plan", width: 1200, height: 1800 },
-          { src: "/images/work-kamancha-04.webp", alt: "Kamançanın ön tərəfi: Məcnun Leylinin qəbri üstündə", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-06.webp", alt: "Məcnun ceyranla, çanağın ümumi görünüşü", width: 1200, height: 1600 },
         ],
       },
       {
         type: "text",
+        heading: "2. Leyli şam və pərvanə ilə",
+        body: [
+          "Məcnundan ayrı salınan Leyli dərdini heç kimə aça bilmir, gecələr tənhalıqda yalnız şama və pərvanəyə müraciət edir. Poemanın ən lirik yerlərindən biri olan bu səhnədə Leyli yanıb əriyən şamda və oda atılan pərvanədə öz taleyini görür. Sədəfdən işlənmiş şam, uçan pərvanələr və ay işığı bu kədərli gecəni canlandırır.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-kamancha-08.webp", alt: "Leyli şam və pərvanə ilə, sədəf səhnə", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-07.webp", alt: "Leyli şam və pərvanə ilə, çanağın ümumi görünüşü", width: 1200, height: 1600 },
+        ],
+      },
+      {
+        type: "text",
+        heading: "3. Məcnun zəncirli halda Leylinin obasında",
+        body: [
+          "Leylini bir dəfə görmək üçün Məcnun özünü zəncirə vurdurur və dilənçi qarının yanında dəli qiyafəsində Leylinin obasına gəlir. Qarı onu çadırdan-çadıra gəzdirir və beləcə Məcnun sevgilisinin çadırına qədər çatır. Səhnədə zəncirli Məcnun, onu aparan qarı və çadırda oturan Leyli təsvir olunub.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-kamancha-10.webp", alt: "Məcnun zəncirli halda Leylinin obasında, sədəf səhnə", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-14.webp", alt: "Zəncirli Məcnun səhnəsi, çanağın yandan görünüşü", width: 1200, height: 1799 },
+        ],
+      },
+      {
+        type: "text",
+        heading: "4. Məcnunun Kəbə ziyarəti",
+        body: [
+          "Oğlunun halından dərdə düşən ata Məcnunu Kəbəyə aparır ki, orada Allahdan ona şəfa diləsin. Lakin Məcnun Kəbənin qarşısında eşqdən qurtulmağı yox, əksinə, eşqinin daha da artmasını diləyir. Səhnədə əsasına söykənmiş ata, yanında Məcnun və arxa planda Kəbə görünür.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-kamancha-16.webp", alt: "Məcnunun Kəbə ziyarəti, sədəf səhnə", width: 1200, height: 1800 },
+        ],
+      },
+      {
+        type: "text",
+        heading: "5. Məcnun Leylinin qəbri üstündə",
+        body: [
+          "Leylinin ölüm xəbərini eşidən Məcnun onun məzarına gəlir. Qəbri qucaqlayıb son dəfə dərdini deyir və elə orada canını tapşırır. Ömür boyu bir-birinə qovuşa bilməyən aşiqlər ölümdən sonra yan-yana dəfn olunur. Usta poemanın bu son səhnəsini gecə səmasının altında, başdaşı ucalan məzarla təsvir edib.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-kamancha-09.webp", alt: "Məcnun Leylinin qəbri üstündə, sədəf səhnə", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-19.webp", alt: "Məcnun Leylinin qəbri üstündə, yaxın plan", width: 1200, height: 1800 },
+          { src: "/images/work-kamancha-04.webp", alt: "Kamançanın ön tərəfi: Məcnun Leylinin qəbri üstündə", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-12.webp", alt: "Qəbir səhnəsi, çanağın yuxarıdan görünüşü", width: 1200, height: 800 },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Ustanın imzası",
         body: [
           'Usta adını burada da incə şəkildə yerləşdirib: çanağın yuxarısında, qolun birləşdiyi yerdə naxışların içində sədəfdən "Balabəy" imzası gizlənib.',
         ],
@@ -247,14 +300,16 @@ export const works: Work[] = [
         ],
       },
       {
+        type: "text",
+        heading: "Kamançanın ümumi görünüşü",
+        body: ["Qolu, kəlləsi və aşıqları da çanaq kimi sədəflə işlənib."],
+      },
+      {
         type: "gallery",
         images: [
           { src: "/images/work-kamancha-11.webp", alt: "Kamançanın ümumi görünüşü, ön tərəf", width: 1200, height: 1600 },
           { src: "/images/work-kamancha-03.webp", alt: "Kamançanın ümumi görünüşü, arxa tərəf", width: 1200, height: 1600 },
-          { src: "/images/work-kamancha-06.webp", alt: "Kamança, yandan görünüş", width: 1200, height: 1600 },
           { src: "/images/work-kamancha-01.webp", alt: "Uzadılmış kamança və naxışlı çanaq", width: 1200, height: 900 },
-          { src: "/images/work-kamancha-12.webp", alt: "Kamançanın çanağı, yuxarıdan görünüş", width: 1200, height: 800 },
-          { src: "/images/work-kamancha-14.webp", alt: "Kamançanın çanağı, yandan görünüş", width: 1200, height: 1799 },
           { src: "/images/work-kamancha-17.webp", alt: "Kamança, ümumi görünüş", width: 1200, height: 1799 },
           { src: "/images/work-kamancha-20.webp", alt: "Kamançanın sədəfli kəllə hissəsi və aşıqları", width: 1200, height: 1800 },
         ],
