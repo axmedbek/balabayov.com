@@ -106,6 +106,16 @@ export default function HomePage() {
             </Reveal>
 
             <ProseBlocks blocks={aboutIntro} />
+
+            <Reveal>
+              <Link
+                href="/biography"
+                className="type-nav mt-2 inline-flex w-fit items-center gap-2 text-ink underline-offset-4 transition-colors hover:text-white hover:underline"
+              >
+                Ətraflı oxu
+                <span aria-hidden>→</span>
+              </Link>
+            </Reveal>
           </div>
 
           <div className="relative w-full xl:h-[648px] xl:flex-1">
