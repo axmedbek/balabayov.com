@@ -52,30 +52,72 @@ export const works: Work[] = [
         ],
       },
       {
+        type: "text",
+        heading: '1. "Yeddi gözəl": Bəhram və Fitnə ovda',
+        body: [
+          'Bəhram şah ovda kənizi Fitnənin gözü qarşısında ceyranın ayağını oxla qulağına tikir. Fitnə isə bunu möcüzə yox, məşqin nəticəsi adlandırır və hökmdarın qəzəbinə gəlir. Usta bu səhnəni çanağın aşağı hissəsində işləyib: ata minmiş Bəhram, yanında Fitnə, ox dəymiş ceyranlar və axan çay.',
+        ],
+      },
+      {
         type: "gallery",
         images: [
-          {
-            src: "/images/work-khamsa-1.jpeg",
-            alt: "Sədəflə bəzədilmiş tarın çanaq hissəsi",
-            width: 694,
-            height: 1040,
-          },
-          {
-            src: "/images/work-khamsa-2.jpeg",
-            alt: "Tarın üzərindəki sədəf naxışların detalı",
-            width: 694,
-            height: 1040,
-          },
-          {
-            src: "/images/work-khamsa-3.jpeg",
-            alt: "Xəmsə səhnələri ilə bəzədilmiş tar",
-            width: 1040,
-            height: 694,
-          },
+          { src: "/images/work-khamsa-1.jpeg", alt: '"Yeddi gözəl": Bəhram və Fitnə ovda, sədəf səhnə', width: 694, height: 1040 },
+          { src: "/images/work-khamsa-2.jpeg", alt: "Tarın çanağı: yuxarıda saray səhnəsi, aşağıda Bəhram və Fitnə ovda", width: 694, height: 1040 },
         ],
       },
       {
         type: "text",
+        heading: '2. "Xosrov və Şirin": Xosrov Şirini bulaqda görür',
+        body: [
+          "Xosrov ova çıxarkən bulaqda çimən Şirini görür və ona vurulur. Poemanın bu məşhur səhnəsi tarın yan tərəfində lirik əhval-ruhiyyədə işlənib: suyun içində Şirin, ağacların arxasında atlı Xosrov.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-khamsa-7.jpeg", alt: '"Xosrov və Şirin": Xosrov Şirini bulaqda görür, sədəf səhnə', width: 4000, height: 3000 },
+        ],
+      },
+      {
+        type: "text",
+        heading: '3. Fərhad Bisütunda və "Kərpickəsən kişinin dastanı"',
+        body: [
+          'Çanağın bu üzündə iki səhnə yan-yanadır. Solda "Xosrov və Şirin"dən Fərhad Bisütun dağını çapır, qayaya Şirinin surətini həkk edib, Şirin isə atla onun yanına gəlir. Sağda "Sirlər xəzinəsi"ndən Kərpickəsən kişinin dastanı: qocalığına baxmayaraq zəhmətlə kərpic kəsən kişi halal əməyin dəyərini anladır.',
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-khamsa-6.jpeg", alt: "Fərhad Bisütunda, atlı Şirin və Kərpickəsən kişi, sədəf səhnələr", width: 4000, height: 3000 },
+        ],
+      },
+      {
+        type: "text",
+        heading: '4. "Leyli və Məcnun": Məcnunun Kəbə ziyarəti',
+        body: [
+          "Bu səhnə tarın qolunda, pərdələrin arasında işlənib. Atası Məcnunu eşqdən qurtarmaq üçün Kəbəyə aparır, Məcnun isə orada eşqinin azalmasını yox, artmasını diləyir. Səhnədə əsalı ata, Məcnun, xurma ağacları və Kəbə görünür.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-khamsa-5.jpeg", alt: "Tarın qolunda Məcnunun Kəbə ziyarəti səhnəsi", width: 1040, height: 694 },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Kəllədə Nizaminin portreti",
+        body: ["Tarın kəlləsini Nizami Gəncəvinin qızıldan işlənmiş portreti bəzəyir."],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-khamsa-4.jpeg", alt: "Tarın kəlləsində Nizami Gəncəvinin qızıl portreti", width: 694, height: 1040 },
+        ],
+      },
+      {
+        type: "text",
+        heading: "Ustanın imzası",
         body: [
           'O, həmişə adını incə şəkildə daxil edir. Diqqətlə baxsanız, sədəf mozaikası ilə yazılmış "Usta Balabəy" yazısını görəcəksiniz — dizaynı pozmayan qədər incə.',
         ],
@@ -99,32 +141,14 @@ export const works: Work[] = [
         ],
       },
       {
+        type: "text",
+        heading: "Tarın ümumi görünüşü",
+        body: [],
+      },
+      {
         type: "gallery",
         images: [
-          {
-            src: "/images/work-khamsa-4.jpeg",
-            alt: "Tarın sədəf işləməsinin yaxın planı",
-            width: 694,
-            height: 1040,
-          },
-          {
-            src: "/images/work-khamsa-5.jpeg",
-            alt: "Xəmsədən səhnə təsviri",
-            width: 1040,
-            height: 694,
-          },
-          {
-            src: "/images/work-khamsa-6.jpeg",
-            alt: "Sədəfli tarın ümumi görünüşü",
-            width: 4000,
-            height: 3000,
-          },
-          {
-            src: "/images/work-khamsa-7.jpeg",
-            alt: "Sədəfli tarın detallı görünüşü",
-            width: 4000,
-            height: 3000,
-          },
+          { src: "/images/work-khamsa-3.jpeg", alt: "Nizaminin Xəmsəsi ilə bəzədilmiş sədəfli tarın ümumi görünüşü", width: 1040, height: 694 },
         ],
       },
     ],
