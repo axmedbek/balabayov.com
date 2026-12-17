@@ -15,43 +15,53 @@ import { getWork } from "@/content/works";
  */
 const FEATURED = [
   {
+    slug: "fuzuli-kamancha",
+    src: "/images/work-kamancha-13.webp",
+    alt: 'Füzulinin "Leyli və Məcnun" mövzusunda sədəfli kamança',
+    width: 1200,
+    height: 800,
+    className: "xl:col-span-2 xl:row-span-2",
+    reveal: "right" as const,
+  },
+  {
+    slug: "nard",
+    src: "/images/home-work-nard.webp",
+    alt: "Sədəfli nərdin oyun xanaları və brilyantla bəzədilmiş nərd daşı",
+    width: 1600,
+    height: 1200,
+    className: "xl:col-span-3 xl:row-span-2",
+    reveal: "left" as const,
+  },
+  {
+    slug: "khamsa-of-nizami",
     src: "/images/home-work-1.jpg",
     alt: "Sədəflə bəzədilmiş tar — Nizaminin Xəmsəsi",
     width: 1500,
     height: 1200,
-    className: "xl:col-span-3 xl:row-span-2",
+    className: "xl:col-span-2 xl:row-span-2",
     reveal: "right" as const,
   },
   {
-    src: "/images/home-work-2.png",
-    alt: "Sədəf işləməsinin detalı",
-    width: 1212,
-    height: 1817,
-    className: "xl:col-span-2 xl:row-span-3",
-    reveal: "left" as const,
-  },
-  {
-    src: "/images/home-work-3.png",
-    alt: "Sədəflə bəzədilmiş musiqi aləti",
-    width: 2828,
-    height: 4032,
-    className: "xl:col-span-2 xl:row-span-3",
+    slug: "qaval",
+    src: "/images/work-qaval-2.webp",
+    alt: "Sədəflə bəzədilmiş qaval",
+    width: 1200,
+    height: 1800,
+    className: "xl:col-span-1 xl:row-span-2",
     reveal: "up" as const,
   },
   {
-    src: "/images/home-work-4.png",
-    alt: "Usta Balabəyin əl işi",
-    width: 1817,
-    height: 1212,
-    className: "xl:col-span-3 xl:row-span-2",
-    reveal: "right" as const,
+    slug: "louvre-tar",
+    src: "/images/work-louvre-1.webp",
+    alt: "Luvr muzeyində saxlanılan sədəfli tar (1993)",
+    width: 1600,
+    height: 1240,
+    className: "xl:col-span-2 xl:row-span-2",
+    reveal: "left" as const,
   },
 ];
 
 export default function HomePage() {
-  // The featured photos are of the Khamsa tar, so the tiles open that work.
-  const firstWork = getWork("khamsa-of-nizami");
-
   return (
     <div className="mx-auto w-full max-w-[1300px] px-5 md:px-[30px] xl:px-10">
       <HomeHero />
@@ -71,7 +81,7 @@ export default function HomePage() {
                 className={tile.className}
               >
                 <Link
-                  href={firstWork ? `/works/${firstWork.slug}` : "/works"}
+                  href={getWork(tile.slug) ? `/works/${tile.slug}` : "/works"}
                   className="group block h-full w-full overflow-hidden"
                 >
                   <Image
