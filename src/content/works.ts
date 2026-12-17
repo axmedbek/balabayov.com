@@ -159,7 +159,7 @@ const allWorks: Work[] = [
       "Qoz ağacı, sədəf, qızıl, qara və ağ brilyant və yaqut (yaqut daşları).",
     introVideo: {
       src: "https://drive.google.com/file/d/1qroc7m_J8GJ0Za0a73A2BRfcgkjcFuI5/preview",
-      title: "Usta Balabəy Nizaminin Xəmsəsi tarı haqqında danışır",
+      title: "Usta Balabəy öz əsərləri haqqında danışır",
       caption: "Sənətkar öz dilindən",
       portrait: true,
     },
@@ -443,6 +443,12 @@ const allWorks: Work[] = [
     title: "Füzulinin \"Leyli və Məcnun\"u (2006–2007)",
     year: 2007,
     materials: "Qoz ağacı, sədəf, brilyant, qızıl.",
+    introVideo: {
+      src: "https://drive.google.com/file/d/1qroc7m_J8GJ0Za0a73A2BRfcgkjcFuI5/preview",
+      title: "Usta Balabəy öz əsərləri haqqında danışır",
+      caption: "Sənətkar öz dilindən",
+      portrait: true,
+    },
     summary:
       'Məhəmməd Füzulinin "Leyli və Məcnun" poemasından səhnələrlə bəzədilmiş sədəfli kamança.',
     cover: {
