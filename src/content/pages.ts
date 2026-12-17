@@ -132,6 +132,7 @@ export const externalFeatures: ExternalFeature[] = [
       width: 16,
       height: 9,
       poster: "/images/work-khamsa-cover.jpeg",
+      poster: "/images/work-khamsa-cover.jpeg",
     },
   },
   {
