@@ -224,6 +224,7 @@ export const works: Work[] = [
       {
         type: "gallery",
         images: [
+          { src: "/images/work-kamancha-signature.webp", alt: 'Çanaqdakı gizli sədəf "Balabəy" imzası: əsl görünüş, vurğulanmış kontur və oxunuş', width: 1087, height: 1446 },
           { src: "/images/work-kamancha-02.webp", alt: 'Çanağın yuxarısında naxışların içində gizlənmiş sədəf "Balabəy" imzası', width: 1200, height: 1600 },
         ],
       },
