@@ -95,7 +95,7 @@ const allWorks: Work[] = [
         type: "text",
         heading: "Müəllifliyin tanınması uğrunda",
         body: [
-          "Luvr muzeyinin kataloqunda tarın mənşəyi \"İran dünyası – Qafqaz\" (Monde iranien – Caucase) kimi göstərilir, ustanın adı isə qeyd olunmayıb. Balabəy Balabəyov ömrünün son illərində muzeylə əlaqə saxlamağa, kataloqda bu alətin məhz Azərbaycan ustası tərəfindən yaradıldığının yazılmasına çalışdı. Lakin ölkədə bu məsələ ilə maraqlanan, ona əhəmiyyət verən olmadı. Halbuki tarın üzərindəki "BAKI-93" yazısı onun Azərbaycanda yaradıldığını özü göstərir.",
+          "Luvr muzeyinin kataloqunda tarın mənşəyi \"İran dünyası – Qafqaz\" (Monde iranien – Caucase) kimi göstərilir, ustanın adı isə qeyd olunmayıb. Balabəy Balabəyov ömrünün son illərində muzeylə əlaqə saxlamağa, kataloqda bu alətin məhz Azərbaycan ustası tərəfindən yaradıldığının yazılmasına çalışdı. Lakin ölkədə bu məsələ ilə maraqlanan, ona əhəmiyyət verən olmadı. Halbuki tarın üzərindəki \"BAKI-93\" yazısı onun Azərbaycanda yaradıldığını özü göstərir.",
         ],
         link: {
           href: "https://collections.louvre.fr/en/ark:/53355/cl010316615",
