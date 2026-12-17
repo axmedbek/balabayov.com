@@ -52,8 +52,8 @@ export default async function WorkDetailPage({
     name: work.title,
     description: work.summary,
     artform: "Sədəf işləmə (mother-of-pearl inlay)",
-    artMedium: work.materials,
-    dateCreated: String(work.year),
+    ...(work.materials ? { artMedium: work.materials } : {}),
+    ...(work.year ? { dateCreated: String(work.year) } : {}),
     image: `${site.url}${work.cover.src}`,
     creator: {
       "@type": "Person",

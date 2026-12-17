@@ -16,9 +16,11 @@ export type WorkBlock =
 export interface Work {
   slug: string;
   title: string;
-  year: number;
+  /** Omit when the year is not known. */
+  year?: number;
   summary: string;
-  materials: string;
+  /** Omit when the materials are not known. */
+  materials?: string;
   cover: WorkImage;
   blocks: WorkBlock[];
 }
@@ -175,6 +177,55 @@ export const works: Work[] = [
           { src: "/images/work-nard-20.webp", alt: "Sədəf mozaikası və naxışlı haşiyə", width: 1200, height: 1600 },
           { src: "/images/work-nard-21.webp", alt: "Sədəf naxışlı kənar haşiyə", width: 1200, height: 1800 },
           { src: "/images/work-nard-22.webp", alt: "Nərdin kənar haşiyəsi və tutacağı", width: 1200, height: 1800 },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "fuzuli-kamancha",
+    title: "Füzulinin \"Leyli və Məcnun\"u",
+    summary:
+      'Məhəmməd Füzulinin "Leyli və Məcnun" poemasından səhnələrlə bəzədilmiş sədəfli kamança.',
+    cover: {
+      src: "/images/work-kamancha-13.webp",
+      alt: "Füzulinin \"Leyli və Məcnun\" mövzusunda sədəflə bəzədilmiş kamança",
+      width: 1200,
+      height: 800,
+    },
+    blocks: [
+      {
+        type: "text",
+        body: [
+          'Bu kamança Məhəmməd Füzulinin "Leyli və Məcnun" poeması mövzusunda bəzədilib. Çanağın üzərində poemadan səhnələr sədəf mozaikası ilə canlandırılıb: ay işığında, ağacların altında Leyli və Məcnunun həsrət dolu dünyası. Səhnələrin arasını incə sədəf naxışları birləşdirir, qolu və kəlləsi də eyni ustalıqla işlənib.',
+          'Kamança ustanın məşhur üçlüyünün bir hissəsidir: Nizami Gəncəvinin "Xəmsə"si ilə bəzədilmiş tar, Füzulinin yaradıcılığından ilhamlanan bu kamança və "Kitabi-Dədə Qorqud" dastanlarını canlandıran saz.',
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-kamancha-04.webp", alt: "Kamançanın ön tərəfi və çanaqdakı sədəf səhnə", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-05.webp", alt: "Ay işığında ağac altında oturan surət, sədəf səhnə", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-08.webp", alt: "Ay və ulduzlar altında oturan surət, yaxın plan", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-07.webp", alt: "Ağac yanında dayanan surət, sədəf səhnə", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-10.webp", alt: "İki surətin təsvir olunduğu sədəf səhnə", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-09.webp", alt: "Çanaqdakı sədəf səhnə və naxışlı haşiyə", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-19.webp", alt: "Çanaqdakı sədəf səhnə, yaxın plan", width: 1200, height: 1800 },
+          { src: "/images/work-kamancha-02.webp", alt: "Çanağın arxasındakı sədəf naxışlar", width: 1200, height: 1600 },
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-kamancha-11.webp", alt: "Kamançanın ümumi görünüşü, ön tərəf", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-03.webp", alt: "Kamançanın ümumi görünüşü, arxa tərəf", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-06.webp", alt: "Kamança, yandan görünüş", width: 1200, height: 1600 },
+          { src: "/images/work-kamancha-01.webp", alt: "Uzadılmış kamança və naxışlı çanaq", width: 1200, height: 900 },
+          { src: "/images/work-kamancha-12.webp", alt: "Kamançanın çanağı, yuxarıdan görünüş", width: 1200, height: 800 },
+          { src: "/images/work-kamancha-14.webp", alt: "Kamançanın çanağı, yandan görünüş", width: 1200, height: 1799 },
+          { src: "/images/work-kamancha-15.webp", alt: "Çanaqdakı səhnə, yandan görünüş", width: 1200, height: 1800 },
+          { src: "/images/work-kamancha-16.webp", alt: "Çanaq və sədəf naxışlar", width: 1200, height: 1800 },
+          { src: "/images/work-kamancha-17.webp", alt: "Kamança, ümumi görünüş", width: 1200, height: 1799 },
+          { src: "/images/work-kamancha-20.webp", alt: "Kamançanın sədəfli kəllə hissəsi və aşıqları", width: 1200, height: 1800 },
         ],
       },
     ],
