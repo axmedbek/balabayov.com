@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ContactSection } from "@/components/ContactSection";
 import { ProseBlocks } from "@/components/ProseBlocks";
 import { Reveal } from "@/components/Reveal";
+import { VideoEmbed } from "@/components/VideoEmbed";
 import { externalFeatures, publicationsIntro } from "@/content/pages";
 import { publications } from "@/content/publications";
 import { site } from "@/content/site";
@@ -91,16 +92,11 @@ export default function PublicationsPage() {
                 <h2 className="type-h3 text-ink">{feature.title}</h2>
 
                 {feature.media.kind === "embed" ? (
-                  <div className="relative aspect-video w-full bg-black">
-                    <iframe
-                      src={feature.media.src}
-                      title={feature.media.alt}
-                      allow="autoplay; fullscreen"
-                      allowFullScreen
-                      loading="lazy"
-                      className="absolute inset-0 h-full w-full border-0"
-                    />
-                  </div>
+                  <VideoEmbed
+                    src={feature.media.src}
+                    title={feature.media.alt}
+                    poster={feature.media.poster}
+                  />
                 ) : (
                   <Image
                     src={feature.media.src}

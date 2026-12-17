@@ -143,6 +143,7 @@ export const externalFeatures: ExternalFeature[] = [
       alt: "Habil Əliyev üçün hazırlanmış kamança, video",
       width: 16,
       height: 9,
+      poster: "/images/pub-1-cover.jpg",
     },
   },
 ];
