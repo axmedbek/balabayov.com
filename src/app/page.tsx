@@ -34,10 +34,10 @@ const FEATURED = [
   },
   {
     slug: "khamsa-of-nizami",
-    src: "/images/home-work-1.jpg",
+    src: "/images/work-khamsa-cover.jpeg",
     alt: "Sədəflə bəzədilmiş tar — Nizaminin Xəmsəsi",
-    width: 1500,
-    height: 1200,
+    width: 1040,
+    height: 694,
     className: "xl:col-span-2 xl:row-span-2",
     reveal: "right" as const,
   },
