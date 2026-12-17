@@ -97,7 +97,10 @@ export default async function WorkDetailPage({
                     key={image.src}
                     delay={i * 0.08}
                     className={
-                      image.width > image.height * 1.6 ? "sm:col-span-2" : ""
+                      image.width > image.height * 1.6 ||
+                      (block.images.length === 1 && image.width > image.height)
+                        ? "sm:col-span-2"
+                        : ""
                     }
                   >
                     <div className="relative">
