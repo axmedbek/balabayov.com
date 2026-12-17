@@ -11,15 +11,20 @@ export function VideoEmbed({
   src,
   title,
   poster,
+  portrait = false,
 }: {
   src: string;
   title: string;
   poster?: string;
+  /** Phone-style 9:16 video instead of 16:9. */
+  portrait?: boolean;
 }) {
   const [playing, setPlaying] = useState(!poster);
 
   return (
-    <div className="relative aspect-video w-full overflow-hidden bg-black">
+    <div
+      className={`relative w-full overflow-hidden bg-black ${portrait ? "aspect-[9/16]" : "aspect-video"}`}
+    >
       {playing ? (
         <iframe
           src={src}

@@ -35,6 +35,8 @@ export interface Work {
   materials?: string;
   /** Omit when there is no photo yet; the works list then shows a plain card. */
   cover?: WorkImage;
+  /** Optional video (e.g. the master explaining the piece) shown beside the opening text. */
+  introVideo?: { src: string; title: string; caption?: string; portrait?: boolean };
   blocks: WorkBlock[];
 }
 
@@ -155,6 +157,12 @@ const allWorks: Work[] = [
       'Nizami Gəncəvinin beş ölməz poeması ("Sirlər Xəzinəsi", "Xosrov və Şirin", "Leyli və Məcnun", "Yeddi Gözəl", "İskəndərnamə") sədəflə naxışlanmışdır.',
     materials:
       "Qoz ağacı, sədəf, qızıl, qara və ağ brilyant və yaqut (yaqut daşları).",
+    introVideo: {
+      src: "https://drive.google.com/file/d/1qroc7m_J8GJ0Za0a73A2BRfcgkjcFuI5/preview",
+      title: "Usta Balabəy Nizaminin Xəmsəsi tarı haqqında danışır",
+      caption: "Sənətkar öz dilindən",
+      portrait: true,
+    },
     cover: {
       src: "/images/work-khamsa-cover.jpeg",
       alt: "Nizaminin Xəmsəsi ilə bəzədilmiş sədəfli tar",

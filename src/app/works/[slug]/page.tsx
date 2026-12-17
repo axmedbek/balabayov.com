@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 
 import { ContactSection } from "@/components/ContactSection";
 import { Reveal } from "@/components/Reveal";
+import { VideoEmbed } from "@/components/VideoEmbed";
 import { site } from "@/content/site";
 import { getWork, works } from "@/content/works";
 
@@ -76,7 +77,33 @@ export default async function WorkDetailPage({
           </Reveal>
 
           {work.blocks.map((block, index) =>
-            block.type === "text" ? (
+            block.type === "text" && index === 0 && work.introVideo ? (
+              // Opening text with the master's own explanation video beside it.
+              <div
+                key={index}
+                className="grid grid-cols-1 items-start gap-10 lg:grid-cols-[minmax(0,1fr)_340px] xl:gap-[60px]"
+              >
+                <div className="flex flex-col gap-5">
+                  {block.body.map((paragraph, i) => (
+                    <p key={i} className="type-body">
+                      {paragraph}
+                    </p>
+                  ))}
+                </div>
+                <figure className="mx-auto flex w-full max-w-[340px] flex-col gap-3">
+                  <VideoEmbed
+                    src={work.introVideo.src}
+                    title={work.introVideo.title}
+                    portrait={work.introVideo.portrait}
+                  />
+                  {work.introVideo.caption ? (
+                    <figcaption className="type-body text-center">
+                      {work.introVideo.caption}
+                    </figcaption>
+                  ) : null}
+                </figure>
+              </div>
+            ) : block.type === "text" ? (
               <div key={index} className="flex max-w-[900px] flex-col gap-5">
                 {block.heading ? (
                   <h2 className="type-h3 pt-6 text-ink">{block.heading}</h2>
