@@ -183,7 +183,9 @@ export const works: Work[] = [
   },
   {
     slug: "fuzuli-kamancha",
-    title: "Füzulinin \"Leyli və Məcnun\"u",
+    title: "Füzulinin \"Leyli və Məcnun\"u (2006–2007)",
+    year: 2007,
+    materials: "Qoz ağacı, sədəf, brilyant, qızıl.",
     summary:
       'Məhəmməd Füzulinin "Leyli və Məcnun" poemasından səhnələrlə bəzədilmiş sədəfli kamança.',
     cover: {
@@ -196,8 +198,9 @@ export const works: Work[] = [
       {
         type: "text",
         body: [
-          'Bu kamança Məhəmməd Füzulinin "Leyli və Məcnun" poeması mövzusunda bəzədilib. Çanağın üzərində poemadan səhnələr sədəf mozaikası ilə canlandırılıb: ay işığında, ağacların altında Leyli və Məcnunun həsrət dolu dünyası. Səhnələrin arasını incə sədəf naxışları birləşdirir, qolu və kəlləsi də eyni ustalıqla işlənib.',
+          'Bu kamança Məhəmməd Füzulinin "Leyli və Məcnun" poeması mövzusunda bəzədilib. Çanağın üzərində poemadan səhnələr sədəf mozaikası ilə canlandırılıb: ay işığında, ağacların altında Leyli və Məcnunun həsrət dolu dünyası, atasının Məcnunu Kəbəyə apardığı səhnə və başqaları. Səhnələrin arasını incə sədəf naxışları birləşdirir, qolu və kəlləsi də eyni ustalıqla işlənib.',
           'Kamança ustanın məşhur üçlüyünün bir hissəsidir: Nizami Gəncəvinin "Xəmsə"si ilə bəzədilmiş tar, Füzulinin yaradıcılığından ilhamlanan bu kamança və "Kitabi-Dədə Qorqud" dastanlarını canlandıran saz.',
+          "Materiallar: Qoz ağacı, sədəf, brilyant, qızıl.",
         ],
       },
       {
@@ -210,7 +213,18 @@ export const works: Work[] = [
           { src: "/images/work-kamancha-10.webp", alt: "İki surətin təsvir olunduğu sədəf səhnə", width: 1200, height: 1600 },
           { src: "/images/work-kamancha-09.webp", alt: "Çanaqdakı sədəf səhnə və naxışlı haşiyə", width: 1200, height: 1600 },
           { src: "/images/work-kamancha-19.webp", alt: "Çanaqdakı sədəf səhnə, yaxın plan", width: 1200, height: 1800 },
-          { src: "/images/work-kamancha-02.webp", alt: "Çanağın arxasındakı sədəf naxışlar", width: 1200, height: 1600 },
+        ],
+      },
+      {
+        type: "text",
+        body: [
+          'Usta adını burada da incə şəkildə yerləşdirib: çanağın yuxarısında, qolun birləşdiyi yerdə naxışların içində sədəfdən "Balabəy" imzası gizlənib.',
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-kamancha-02.webp", alt: 'Çanağın yuxarısında naxışların içində gizlənmiş sədəf "Balabəy" imzası', width: 1200, height: 1600 },
         ],
       },
       {
@@ -222,8 +236,7 @@ export const works: Work[] = [
           { src: "/images/work-kamancha-01.webp", alt: "Uzadılmış kamança və naxışlı çanaq", width: 1200, height: 900 },
           { src: "/images/work-kamancha-12.webp", alt: "Kamançanın çanağı, yuxarıdan görünüş", width: 1200, height: 800 },
           { src: "/images/work-kamancha-14.webp", alt: "Kamançanın çanağı, yandan görünüş", width: 1200, height: 1799 },
-          { src: "/images/work-kamancha-15.webp", alt: "Çanaqdakı səhnə, yandan görünüş", width: 1200, height: 1800 },
-          { src: "/images/work-kamancha-16.webp", alt: "Çanaq və sədəf naxışlar", width: 1200, height: 1800 },
+          { src: "/images/work-kamancha-16.webp", alt: "Məcnunun atası onu Kəbəyə aparır, sədəf səhnə", width: 1200, height: 1800 },
           { src: "/images/work-kamancha-17.webp", alt: "Kamança, ümumi görünüş", width: 1200, height: 1799 },
           { src: "/images/work-kamancha-20.webp", alt: "Kamançanın sədəfli kəllə hissəsi və aşıqları", width: 1200, height: 1800 },
         ],
