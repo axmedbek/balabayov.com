@@ -66,6 +66,12 @@ const allWorks: Work[] = [
           { src: "/images/work-qaval-3.webp", alt: "Qavalın sədəfli çənbəri və metal halqaları, yaxın plan", width: 1200, height: 1800 },
         ],
       },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-qaval-trio.webp", alt: "Sədəfli qaval, tar və kamança bir yerdə", width: 1600, height: 1066 },
+        ],
+      },
     ],
   },
   {

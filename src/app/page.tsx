@@ -43,11 +43,11 @@ const FEATURED = [
   },
   {
     slug: "qaval",
-    src: "/images/work-qaval-2.webp",
-    alt: "Sədəflə bəzədilmiş qaval",
-    width: 1200,
-    height: 1800,
-    className: "xl:col-span-1 xl:row-span-2",
+    src: "/images/work-qaval-trio.webp",
+    alt: "Sədəfli qaval, tar və kamança bir yerdə",
+    width: 1600,
+    height: 1066,
+    className: "xl:col-span-3 xl:row-span-2",
     reveal: "up" as const,
   },
   {
@@ -56,7 +56,7 @@ const FEATURED = [
     alt: "Luvr muzeyində saxlanılan sədəfli tar (1993)",
     width: 1600,
     height: 1240,
-    className: "xl:col-span-2 xl:row-span-2",
+    className: "sm:col-span-2 xl:col-span-5 xl:row-span-3",
     reveal: "left" as const,
   },
 ];
