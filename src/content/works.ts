@@ -66,7 +66,20 @@ export const works: Work[] = [
       },
       {
         type: "text",
-        heading: '2. "Xosrov və Şirin": Xosrov Şirini bulaqda görür',
+        heading: '2. "Sirlər xəzinəsi": Kərpickəsən kişinin dastanı',
+        body: [
+          "Bir gənc qocalığına baxmayaraq zəhmətlə kərpic kəsən kişiyə rişxənd edir: bu yaşda bu ağır işin nəyinə lazımdır? Qoca cavab verir ki, başqasına əl açmamaq, alın təri ilə çörək qazanmaq üçün işləyir. Nizami bu dastanla halal əməyin dəyərini anladır. Usta səhnəni çanağın arxa üzündə, qızıl simgirin sağ tərəfində işləyib: kərpic kəsən qoca, yığılmış kərpiclər və onunla danışan gənc.",
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
+          { src: "/images/work-khamsa-n04.webp", alt: "Kərpic kəsən qoca və gənc, yığılmış kərpiclər", width: 1200, height: 900 },
+        ],
+      },
+      {
+        type: "text",
+        heading: '3. "Xosrov və Şirin": Xosrov Şirini bulaqda görür',
         body: [
           "Xosrov ova çıxarkən bulaqda çimən Şirini görür və ona vurulur. Poemanın bu məşhur səhnəsi tarın yan tərəfində lirik əhval-ruhiyyədə işlənib: suyun içində Şirin, ağacların arxasında atlı Xosrov.",
         ],
@@ -80,23 +93,20 @@ export const works: Work[] = [
       },
       {
         type: "text",
-        heading: '3. Fərhad Bisütunda və "Kərpickəsən kişinin dastanı"',
+        heading: '4. "Xosrov və Şirin": Fərhad Bisütunda',
         body: [
-          'Çanağın bu üzündə iki səhnə yan-yanadır. Solda "Xosrov və Şirin"dən Fərhad Bisütun dağını çapır, qayaya Şirinin surətini həkk edib, Şirin isə atla onun yanına gəlir. Sağda "Sirlər xəzinəsi"ndən Kərpickəsən kişinin dastanı: qocalığına baxmayaraq zəhmətlə kərpic kəsən kişi halal əməyin dəyərini anladır.',
+          "Şirinə aşiq olan Fərhad onun üçün Bisütun dağını çapıb yol açmağa başlayır və qayanın üzərinə Şirinin surətini həkk edir. Şirin atla onun yanına gəlir və Fərhadın zəhmətinə heyran qalır. Usta Fərhadı külüngü əlində, qayadakı surəti və atlı Şirini çanağın arxa üzündə, qızıl simgirin sol tərəfində işləyib.",
         ],
       },
       {
         type: "gallery",
         images: [
-          { src: "/images/work-khamsa-6.jpeg", alt: "Fərhad Bisütunda, atlı Şirin və Kərpickəsən kişi, sədəf səhnələr", width: 4000, height: 3000 },
-          { src: "/images/work-khamsa-n05.webp", alt: "Çanağın arxa üzü: solda Fərhad və Şirin, sağda Kərpickəsən kişi", width: 1200, height: 900 },
-          { src: "/images/work-khamsa-n03.webp", alt: "Bisütun dağını çapan Fərhad və atlı Şirin, yaxın plan", width: 1200, height: 900 },
-          { src: "/images/work-khamsa-n04.webp", alt: "Kərpickəsən kişi və gənc, yaxın plan", width: 1200, height: 900 },
+          { src: "/images/work-khamsa-n03.webp", alt: "Bisütun dağını çapan Fərhad, qayadakı Şirin surəti və atlı Şirin", width: 1200, height: 900 },
         ],
       },
       {
         type: "text",
-        heading: '4. "Xosrov və Şirin": saray məclisi',
+        heading: '5. "Xosrov və Şirin": saray məclisi',
         body: [
           "Xosrovun sarayındakı məclislər poemada Barbəd və Nəkisa kimi məşhur musiqiçilərin ifası ilə keçir. Bu səhnədə taclı hökmdar və xanım sütunlu eyvanda oturub, önlərində meyvə və daş-qaşla dolu qablar var. Ətrafda çəng, dəf və saz çalan musiqiçilər əyləşib, səhnənin arxasında isə ay və ulduzlu gecə səması görünür.",
         ],
@@ -109,7 +119,7 @@ export const works: Work[] = [
       },
       {
         type: "text",
-        heading: '5. "Leyli və Məcnun": Məcnun vəhşi heyvanlar arasında',
+        heading: '6. "Leyli və Məcnun": Məcnun vəhşi heyvanlar arasında',
         body: [
           "Eşqindən səhraya düşən Məcnun vəhşi heyvanlarla dostlaşır: şir və ceyranlar onun yanından ayrılmır. Səhnənin bir tərəfində heyvanların arasında dayanan Məcnun, digər tərəfində çadırda oturan Leyli təsvir olunub. Ayrı düşmüş iki aşiq burada eyni səhnədə, bir ağacın iki tərəfində görünür.",
         ],
@@ -122,7 +132,7 @@ export const works: Work[] = [
       },
       {
         type: "text",
-        heading: '6. "Leyli və Məcnun": Məcnunun Kəbə ziyarəti',
+        heading: '7. "Leyli və Məcnun": Məcnunun Kəbə ziyarəti',
         body: [
           "Bu səhnə tarın qolunda, pərdələrin arasında işlənib. Atası Məcnunu eşqdən qurtarmaq üçün Kəbəyə aparır, Məcnun isə orada eşqinin azalmasını yox, artmasını diləyir. Səhnədə əsalı ata, Məcnun, xurma ağacları və Kəbə görünür, qolun digər hissəsində isə dəvə karvanı və zəvvarlar işlənib.",
         ],
@@ -137,7 +147,7 @@ export const works: Work[] = [
       },
       {
         type: "text",
-        heading: '7. "Yeddi gözəl": Bəhram və Fitnə ovda',
+        heading: '8. "Yeddi gözəl": Bəhram və Fitnə ovda',
         body: [
           'Bəhram şah ovda kənizi Fitnənin gözü qarşısında ceyranın ayağını oxla qulağına tikir. Fitnə isə bunu möcüzə yox, məşqin nəticəsi adlandırır və hökmdarın qəzəbinə gəlir. Usta bu səhnəni çanağın aşağı hissəsində işləyib: ata minmiş Bəhram, yanında Fitnə, ox dəymiş ceyranlar və axan çay.',
         ],
@@ -152,7 +162,7 @@ export const works: Work[] = [
       },
       {
         type: "text",
-        heading: '8. "Yeddi gözəl": Bəhram və çoban',
+        heading: '9. "Yeddi gözəl": Bəhram və çoban',
         body: [
           "Bəhram ovdan qayıdarkən bir çobanın itini ağacdan asdığını görür. Çoban izah edir ki, sürünü qoruması lazım olan it dişi canavarla əlbir olub qoyunları ona yedirdirmiş. Bu əhvalat Bəhramın gözünü açır: o, öz vəzirinin də xəyanət edib xalqı soyduğunu anlayır və ölkədə ədaləti bərpa edir. Səhnədə atlı Bəhram, əsalı qoca çoban, ağacdan asılmış it və qoyunlar təsvir olunub.",
         ],
@@ -166,7 +176,7 @@ export const works: Work[] = [
       },
       {
         type: "text",
-        heading: '9. "İskəndərnamə": İskəndər və alimlər',
+        heading: '10. "İskəndərnamə": İskəndər və alimlər',
         body: [
           '"İskəndərnamə"də İskəndər dövrün alim və filosoflarını ətrafına toplayıb onlarla dünyanın yaranışı, hikmət və ədalət haqqında söhbət edir. Çanağın yuxarı hissəsində taxtda oturan hökmdar və onun qarşısında əlində kitab tutan müdrik qocalar bu hikmət məclisini canlandırır.',
         ],
@@ -223,6 +233,7 @@ export const works: Work[] = [
         type: "gallery",
         images: [
           { src: "/images/work-khamsa-3.jpeg", alt: "Nizaminin Xəmsəsi ilə bəzədilmiş sədəfli tarın ümumi görünüşü", width: 1040, height: 694 },
+          { src: "/images/work-khamsa-6.jpeg", alt: "Çanağın arxa üzü: solda Fərhad və atlı Şirin, sağda Kərpickəsən kişi", width: 4000, height: 3000 },
           { src: "/images/work-khamsa-n17.webp", alt: "Tarın tam boyu, öndən görünüş", width: 1200, height: 1600 },
           { src: "/images/work-khamsa-n18.webp", alt: "Tarın yandan görünüşü", width: 1200, height: 1799 },
           { src: "/images/work-khamsa-n14.webp", alt: "Tarın çanağı öndən: yuxarıda alimlər məclisi, aşağıda Bəhram ovda", width: 1200, height: 1600 },
