@@ -82,11 +82,22 @@ export const works: Work[] = [
         type: "gallery",
         images: [
           {
-            src: "/images/work-khamsa-signature.jpg",
-            alt: 'Sədəf mozaikası ilə yazılmış "Usta Balabəy" imzası',
-            width: 5314,
-            height: 2587,
+            src: "/images/work-khamsa-signature-highlighted.webp",
+            alt: 'Tarın çanağında naxışların içində gizlənmiş sədəf "Usta Balabəy" yazısı: əsl görünüş, vurğulanmış kontur və oxunuş',
+            width: 1087,
+            height: 1446,
           },
+          {
+            src: "/images/work-khamsa-signature-photo.webp",
+            alt: 'Tarın çanağı: "Usta Balabəy" yazısı sədəf torun içində, orijinal foto',
+            width: 896,
+            height: 968,
+          },
+        ],
+      },
+      {
+        type: "gallery",
+        images: [
           {
             src: "/images/work-khamsa-4.jpeg",
             alt: "Tarın sədəf işləməsinin yaxın planı",
