@@ -131,6 +131,7 @@ export const externalFeatures: ExternalFeature[] = [
       alt: "UNESCO: Mirvari inkrustasiyası sənətkarlığı, video",
       width: 16,
       height: 9,
+      poster: "/images/work-khamsa-cover.jpeg",
     },
   },
   {
