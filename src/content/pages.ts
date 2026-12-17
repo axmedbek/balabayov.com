@@ -16,7 +16,8 @@ export interface ExternalFeature {
   sourceLabel: string;
   sourceHref: string;
   media: {
-    kind: "image" | "video";
+    /** "embed": src is a player URL (e.g. Google Drive /preview) shown in an iframe. */
+    kind: "image" | "video" | "embed";
     src: string;
     alt: string;
     width: number;
@@ -125,11 +126,11 @@ export const externalFeatures: ExternalFeature[] = [
     sourceLabel: "\"UNESCO: Mirvari inkrustasiyası sənətkarlığı\"",
     sourceHref: "https://ich.unesco.org/en/RL/craftsmanship-of-mother-of-pearl-inlay-01874",
     media: {
-      kind: "image",
-      src: "/images/pub-unesco.png",
-      alt: "UNESCO qeyri-maddi mədəni irs siyahısı",
-      width: 2850,
-      height: 1536,
+      kind: "embed",
+      src: "https://drive.google.com/file/d/1DFB-urDboRaeYxCOAYjYzcDMsyp94PrO/preview",
+      alt: "UNESCO: Mirvari inkrustasiyası sənətkarlığı, video",
+      width: 16,
+      height: 9,
     },
   },
   {
@@ -137,11 +138,11 @@ export const externalFeatures: ExternalFeature[] = [
     sourceLabel: "Xəzər TV Habil Əliyev 03.11.2012",
     sourceHref: "https://youtu.be/54ehDysUWyY?si=vQ4EmFoUmDgXbY8r&t=708",
     media: {
-      kind: "image",
-      src: "/images/pub-kamancha.png",
-      alt: "Habil Əliyev üçün hazırlanmış kamança",
-      width: 1042,
-      height: 724,
+      kind: "embed",
+      src: "https://drive.google.com/file/d/10ByY6GFEkbrF67_RNeUKQTzRRRa_Ete_/preview",
+      alt: "Habil Əliyev üçün hazırlanmış kamança, video",
+      width: 16,
+      height: 9,
     },
   },
 ];

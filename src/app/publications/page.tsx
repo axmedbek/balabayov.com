@@ -90,14 +90,27 @@ export default function PublicationsPage() {
               <article className="flex flex-col gap-5">
                 <h2 className="type-h3 text-ink">{feature.title}</h2>
 
-                <Image
-                  src={feature.media.src}
-                  alt={feature.media.alt}
-                  width={feature.media.width}
-                  height={feature.media.height}
-                  sizes="100vw"
-                  className="h-auto w-full object-cover"
-                />
+                {feature.media.kind === "embed" ? (
+                  <div className="relative aspect-video w-full bg-black">
+                    <iframe
+                      src={feature.media.src}
+                      title={feature.media.alt}
+                      allow="autoplay; fullscreen"
+                      allowFullScreen
+                      loading="lazy"
+                      className="absolute inset-0 h-full w-full border-0"
+                    />
+                  </div>
+                ) : (
+                  <Image
+                    src={feature.media.src}
+                    alt={feature.media.alt}
+                    width={feature.media.width}
+                    height={feature.media.height}
+                    sizes="100vw"
+                    className="h-auto w-full object-cover"
+                  />
+                )}
 
                 <p className="type-body">
                   Mənbə:{" "}
