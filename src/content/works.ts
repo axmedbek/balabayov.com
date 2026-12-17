@@ -132,7 +132,7 @@ export const works: Work[] = [
         images: [
           { src: "/images/work-khamsa-5.jpeg", alt: "Tarın qolunda Məcnunun Kəbə ziyarəti səhnəsi", width: 1040, height: 694 },
           { src: "/images/work-khamsa-n06.webp", alt: "Tarın qolunda zəvvarlar və xurma ağacları, yaxın plan", width: 1200, height: 1600 },
-          { src: "/images/work-khamsa-n07.webp", alt: "Tarın qolunda dəvə karvanı və zəvvarlar", width: 1200, height: 1600 },
+          { src: "/images/work-khamsa-n07h.webp", alt: "Tarın qolunda dəvə karvanı və zəvvarlar", width: 1600, height: 600 },
         ],
       },
       {
