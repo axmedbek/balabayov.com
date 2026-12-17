@@ -4,6 +4,8 @@ export interface WorkImage {
   alt: string;
   width: number;
   height: number;
+  /** Transparent SVG with the same aspect ratio, drawn over the photo (e.g. to trace a hidden inscription). */
+  overlay?: string;
   /** Covers only: turn a portrait photo 90° counter-clockwise so the works-list card is landscape. */
   rotate?: 90;
 }
@@ -82,16 +84,17 @@ export const works: Work[] = [
         type: "gallery",
         images: [
           {
-            src: "/images/work-khamsa-signature-highlighted.webp",
-            alt: 'Tarın çanağında naxışların içində gizlənmiş sədəf "Usta Balabəy" yazısı: əsl görünüş, vurğulanmış kontur və oxunuş',
-            width: 1087,
-            height: 1446,
+            src: "/images/work-khamsa-signature-photo.webp",
+            alt: 'Tarın çanağı: "Usta Balabəy" yazısı sədəf torun içində gizlənib, orijinal foto',
+            width: 896,
+            height: 968,
           },
           {
             src: "/images/work-khamsa-signature-photo.webp",
-            alt: 'Tarın çanağı: "Usta Balabəy" yazısı sədəf torun içində, orijinal foto',
+            alt: 'Eyni foto: sədəf torun içindəki "Usta Balabəy" hərflərinin xətləri sarı rənglə vurğulanıb',
             width: 896,
             height: 968,
+            overlay: "/images/work-khamsa-signature-trace.svg",
           },
         ],
       },

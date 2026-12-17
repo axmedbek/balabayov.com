@@ -100,14 +100,25 @@ export default async function WorkDetailPage({
                       image.width > image.height * 1.6 ? "sm:col-span-2" : ""
                     }
                   >
-                    <Image
-                      src={image.src}
-                      alt={image.alt}
-                      width={image.width}
-                      height={image.height}
-                      sizes="(max-width: 640px) 100vw, 50vw"
-                      className="h-auto w-full object-cover"
-                    />
+                    <div className="relative">
+                      <Image
+                        src={image.src}
+                        alt={image.alt}
+                        width={image.width}
+                        height={image.height}
+                        sizes="(max-width: 640px) 100vw, 50vw"
+                        className="h-auto w-full object-cover"
+                      />
+                      {image.overlay ? (
+                        // eslint-disable-next-line @next/next/no-img-element
+                        <img
+                          src={image.overlay}
+                          alt=""
+                          aria-hidden
+                          className="pointer-events-none absolute inset-0 h-full w-full"
+                        />
+                      ) : null}
+                    </div>
                   </Reveal>
                 ))}
               </div>
