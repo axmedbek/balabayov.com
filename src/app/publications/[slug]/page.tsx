@@ -124,7 +124,37 @@ export default async function PublicationDetailPage({
                             ? "mx-auto h-auto w-full max-w-[420px]"
                             : "h-auto w-full object-cover"
                         }
+                        // Small originals (e.g. a portrait photo) are not blown up past twice their size.
+                        style={
+                          block.image.centered
+                            ? { maxWidth: Math.min(420, block.image.width * 2) }
+                            : undefined
+                        }
                       />
+                    </Reveal>
+                  );
+
+                case "images":
+                  return (
+                    <Reveal
+                      key={index}
+                      className="flex flex-wrap items-center justify-center gap-4 py-4"
+                    >
+                      {block.images.map((image) => (
+                        <Image
+                          key={image.src}
+                          src={image.src}
+                          alt={image.alt}
+                          width={image.width}
+                          height={image.height}
+                          sizes="(max-width: 640px) 100vw, 50vw"
+                          className={
+                            image.width > image.height * 2.5
+                              ? "h-auto w-full max-w-[900px]"
+                              : "h-[260px] w-auto max-w-full object-contain sm:h-[360px]"
+                          }
+                        />
+                      ))}
                     </Reveal>
                   );
 
